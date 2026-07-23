@@ -1,0 +1,49 @@
+name: svg_filter_lab_example
+description: "Runnable host app for the SVG Filter Lab PoC."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # The package under test. Provides the reusable, unit-tested filter math
+  # (ColorMatrixUtils / FilterMatrixBuilder / PhotoFilterPreset) and the
+  # SVG rasterizer used by the lab.
+  flutter_svg_filter:
+    path: ../
+
+  # flutter_svg is a direct dependency of the example too, because the lab
+  # widgets render SvgPicture directly.
+  flutter_svg: ^2.0.10
+
+  # State management for the lab. Cubit is used for user settings + on/off
+  # toggles; BlocSelector drives fine-grained rebuilds so a single slider does
+  # not repaint the whole screen. Deliberately NOT freezed — the state class is
+  # a hand-written Equatable to avoid introducing build_runner/codegen.
+  flutter_bloc: ^9.0.0
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  bloc_test: ^10.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/svg_filter_lab/
+
+  # Fragment shaders for the Shader Distortion section. Compiled by the engine
+  # at build time; loaded at runtime via ui.FragmentProgram.fromAsset.
+  shaders:
+    - shaders/svg_filter_lab/grain.frag
+    - shaders/svg_filter_lab/displacement.frag

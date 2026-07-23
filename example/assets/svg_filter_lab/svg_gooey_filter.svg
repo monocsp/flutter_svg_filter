@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="goo">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"/>
+      <feColorMatrix
+        in="blur"
+        type="matrix"
+        values="
+          1 0 0 0 0
+          0 1 0 0 0
+          0 0 1 0 0
+          0 0 0 18 -7
+        "/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="200" height="200" fill="#12141C"/>
+  <!-- In a browser these three circles would fuse into one gooey blob. -->
+  <g filter="url(#goo)" fill="#38E1B0">
+    <circle cx="78" cy="100" r="30"/>
+    <circle cx="122" cy="100" r="30"/>
+    <circle cx="100" cy="130" r="26"/>
+  </g>
+</svg>
