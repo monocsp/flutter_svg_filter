@@ -10,6 +10,9 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  # SVG rendering + rasterization (vector_graphics `vg` API for SVG -> ui.Picture).
+  # Added for the SVG Filter Lab PoC; see docs/svg_filter_lab.md.
+  flutter_svg: ^2.0.10
 
 dev_dependencies:
   flutter_test:

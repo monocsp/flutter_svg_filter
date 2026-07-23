@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="displacement">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" result="noise"/>
+      <feDisplacementMap
+        in="SourceGraphic"
+        in2="noise"
+        scale="25"
+        xChannelSelector="R"
+        yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="200" height="200" fill="#12141C"/>
+  <!-- In a browser these straight stripes would ripple/warp via the noise map. -->
+  <g filter="url(#displacement)">
+    <rect x="20" y="30" width="160" height="24" fill="#4F8CFF"/>
+    <rect x="20" y="70" width="160" height="24" fill="#38E1B0"/>
+    <rect x="20" y="110" width="160" height="24" fill="#F4B740"/>
+    <rect x="20" y="150" width="160" height="24" fill="#EF5DA8"/>
+  </g>
+</svg>

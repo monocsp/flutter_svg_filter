@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="colorMatrix">
+      <feColorMatrix
+        type="matrix"
+        values="
+          1 0 0 0 0
+          0 0.5 0 0 0
+          0 0 0.5 0 0
+          0 0 0 1 0
+        "/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="200" height="200" fill="#12141C"/>
+  <!-- In a browser green+blue channels would be halved (image turns reddish). -->
+  <g filter="url(#colorMatrix)">
+    <circle cx="100" cy="100" r="70" fill="#E8E8E8"/>
+    <rect x="60" y="60" width="80" height="80" rx="8" fill="#7AC6FF"/>
+  </g>
+</svg>

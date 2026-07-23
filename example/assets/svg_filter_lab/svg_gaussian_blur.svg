@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="200" height="200" fill="#12141C"/>
+  <!-- In a browser this circle+text would be softly blurred by filter="url(#blur)". -->
+  <g filter="url(#blur)">
+    <circle cx="100" cy="80" r="50" fill="#4F8CFF"/>
+    <rect x="55" y="120" width="90" height="46" rx="10" fill="#FF6B6B"/>
+  </g>
+</svg>
