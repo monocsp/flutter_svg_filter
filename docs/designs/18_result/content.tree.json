@@ -1,0 +1,3642 @@
+{
+  "id": "3374:58590",
+  "name": "Content",
+  "type": "FRAME",
+  "bbox": {
+    "x": 27711.0,
+    "y": -17383.0,
+    "w": 375.0,
+    "h": 817.0
+  },
+  "layout": {
+    "mode": "VERTICAL",
+    "itemSpacing": 28.0,
+    "counterAxisAlign": "CENTER",
+    "counterSizing": "FIXED",
+    "sizingH": "FIXED",
+    "sizingV": "HUG",
+    "wrap": "NO_WRAP",
+    "padding": {
+      "t": 20.0,
+      "r": 20.0,
+      "b": 100.0,
+      "l": 20.0
+    }
+  },
+  "children": [
+    {
+      "id": "3374:58591",
+      "name": "Date",
+      "type": "TEXT",
+      "bbox": {
+        "x": 27731.0,
+        "y": -17363.0,
+        "w": 335.0,
+        "h": 31.0
+      },
+      "text": {
+        "characters": "7월 14일 화요일",
+        "fontFamily": "NanumSquareRound",
+        "fontPostScriptName": "NanumSquareRoundB",
+        "fontWeight": 700,
+        "fontSize": 24.0,
+        "lineHeightPx": 31.19999885559082,
+        "lineHeightPercent": 114.53744506835938,
+        "lineHeightUnit": "FONT_SIZE_%",
+        "letterSpacing": 0.0,
+        "textAlignHorizontal": "LEFT",
+        "textAlignVertical": "CENTER",
+        "color": "#48403c",
+        "fakeBold": {
+          "strokeWidth": 0.20000001788139343,
+          "strokeColor": "#48403c",
+          "fillColor": "#48403c",
+          "strokeAlign": "OUTSIDE",
+          "confidence": "high",
+          "reason": "thin stroke + colors match",
+          "hint": "fake-bold — Flutter 구현: FakeBoldText(data, style: ..., strokeWidth: 0.20000001788139343)"
+        }
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#48403c"
+        }
+      ],
+      "strokes": [
+        {
+          "type": "SOLID",
+          "color": "#48403c"
+        }
+      ],
+      "strokeWeight": 0.20000001788139343
+    },
+    {
+      "id": "3374:58592",
+      "name": "image",
+      "type": "INSTANCE",
+      "bbox": {
+        "x": 27731.0,
+        "y": -17304.0,
+        "w": 335.0,
+        "h": 335.0
+      },
+      "children": [
+        {
+          "id": "I3374:58592;2405:80154",
+          "name": "map",
+          "type": "INSTANCE",
+          "bbox": {
+            "x": 27731.0,
+            "y": -17245.0,
+            "w": 335.0,
+            "h": 276.0
+          },
+          "children": [
+            {
+              "id": "I3374:58592;2405:80154;2405:80063",
+              "name": "rare",
+              "type": "INSTANCE",
+              "bbox": {
+                "x": 27831.9,
+                "y": -17246.0,
+                "w": 228.7,
+                "h": 277.0
+              },
+              "children": [
+                {
+                  "id": "I3374:58592;2405:80154;2405:80063;3374:56750",
+                  "name": "image",
+                  "type": "FRAME",
+                  "bbox": {
+                    "x": 27832.0,
+                    "y": -17227.0,
+                    "w": 225.7,
+                    "h": 257.6
+                  },
+                  "layout": {
+                    "mode": "VERTICAL",
+                    "primaryAxisAlign": "CENTER",
+                    "counterAxisAlign": "CENTER",
+                    "primarySizing": "FIXED",
+                    "counterSizing": "FIXED",
+                    "sizingH": "FIXED",
+                    "sizingV": "FIXED",
+                    "wrap": "NO_WRAP",
+                    "padding": {
+                      "t": 15.359999656677246,
+                      "r": 15.359999656677246,
+                      "b": 30.719999313354492,
+                      "l": 15.359999656677246
+                    }
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": "#fffef8"
+                    }
+                  ],
+                  "effects": [
+                    {
+                      "type": "DROP_SHADOW",
+                      "color": "#0000001a",
+                      "offset": {
+                        "x": 0.0,
+                        "y": 2.8
+                      },
+                      "radius": 13.765625
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "I3374:58592;2405:80154;2405:80063;3374:56751",
+                      "name": "Frame 2087329380",
+                      "type": "FRAME",
+                      "bbox": {
+                        "x": 27851.9,
+                        "y": -17209.5,
+                        "w": 188.1,
+                        "h": 207.3
+                      },
+                      "clipsContent": true,
+                      "children": [
+                        {
+                          "id": "I3374:58592;2405:80154;2405:80063;3374:56752",
+                          "name": "background",
+                          "type": "RECTANGLE",
+                          "bbox": {
+                            "x": 27846.5,
+                            "y": -17197.0,
+                            "w": 196.4,
+                            "h": 201.2
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#897664"
+                            }
+                          ],
+                          "effects": [
+                            {
+                              "type": "TEXTURE",
+                              "radius": 3.8399999141693115
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:80154;2405:80063;3374:56753",
+                          "name": "Group 2085673741",
+                          "type": "GROUP",
+                          "bbox": {
+                            "x": 27819.0,
+                            "y": -17132.3,
+                            "w": 208.4,
+                            "h": 129.9
+                          },
+                          "children": [
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56754",
+                              "name": "Vector 8820",
+                              "type": "VECTOR",
+                              "opacity": 0.3,
+                              "blendMode": "MULTIPLY",
+                              "bbox": {
+                                "x": 27819.0,
+                                "y": -17096.9,
+                                "w": 157.8,
+                                "h": 87.4
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "opacity": 0.2199999988079071,
+                                  "color": "#8ac26e38"
+                                }
+                              ],
+                              "strokeWeight": 42.336002349853516,
+                              "effects": [
+                                {
+                                  "type": "TEXTURE",
+                                  "radius": 1.6128000020980835
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56755",
+                              "name": "Vector 8822",
+                              "type": "VECTOR",
+                              "opacity": 0.3,
+                              "blendMode": "MULTIPLY",
+                              "bbox": {
+                                "x": 27888.1,
+                                "y": -17122.2,
+                                "w": 139.4,
+                                "h": 84.0
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "opacity": 0.17000000178813934,
+                                  "color": "#5cb5682b"
+                                }
+                              ],
+                              "strokeWeight": 42.336002349853516,
+                              "effects": [
+                                {
+                                  "type": "TEXTURE",
+                                  "radius": 1.6128000020980835
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:80154;2405:80063;3374:56756",
+                          "name": "Vector 8920",
+                          "type": "VECTOR",
+                          "bbox": {
+                            "x": 27870.1,
+                            "y": -17196.2,
+                            "w": 137.8,
+                            "h": 165.9
+                          },
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": "#fffef8"
+                            }
+                          ],
+                          "strokeWeight": 7.679999828338623
+                        },
+                        {
+                          "id": "I3374:58592;2405:80154;2405:80063;3374:56757",
+                          "name": "Union",
+                          "type": "BOOLEAN_OPERATION",
+                          "bbox": {
+                            "x": 27878.4,
+                            "y": -17061.4,
+                            "w": 33.6,
+                            "h": 30.9
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#f97c7c"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56758",
+                              "name": "Vector 8839",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27884.2,
+                                "y": -17055.9,
+                                "w": 21.5,
+                                "h": 19.8
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 7.679999828338623
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56759",
+                              "name": "Vector 8840",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27882.6,
+                                "y": -17057.1,
+                                "w": 25.6,
+                                "h": 21.6
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 7.679999828338623
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:80154;2405:80063;3374:56760",
+                          "name": "Union",
+                          "type": "BOOLEAN_OPERATION",
+                          "bbox": {
+                            "x": 27917.1,
+                            "y": -17057.2,
+                            "w": 70.6,
+                            "h": 39.7
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#f97c7c"
+                            }
+                          ],
+                          "children": [
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56761",
+                              "name": "Vector 8921",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27927.4,
+                                "y": -17054.7,
+                                "w": 1.7,
+                                "h": 5.3
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56762",
+                              "name": "Vector 8922",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27920.6,
+                                "y": -17048.5,
+                                "w": 8.5,
+                                "h": 9.1
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56763",
+                              "name": "Vector 8923",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27928.5,
+                                "y": -17043.2,
+                                "w": 5.0,
+                                "h": 2.3
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56764",
+                              "name": "Vector 8924",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27934.1,
+                                "y": -17048.9,
+                                "w": 3.5,
+                                "h": 11.9
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56765",
+                              "name": "Vector 8925",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27935.9,
+                                "y": -17042.6,
+                                "w": 4.3,
+                                "h": 2.3
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56766",
+                              "name": "Vector 8926",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27926.0,
+                                "y": -17035.5,
+                                "w": 7.6,
+                                "h": 8.6
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56767",
+                              "name": "Vector 8927",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27931.6,
+                                "y": -17032.1,
+                                "w": 4.1,
+                                "h": 5.4
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56768",
+                              "name": "Vector 8928",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27942.0,
+                                "y": -17047.3,
+                                "w": 6.8,
+                                "h": 7.1
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56769",
+                              "name": "Vector 8929",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27952.6,
+                                "y": -17047.5,
+                                "w": 2.3,
+                                "h": 8.5
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56770",
+                              "name": "Vector 8930",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27954.2,
+                                "y": -17044.0,
+                                "w": 1.8,
+                                "h": 0.6
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56771",
+                              "name": "Vector 8931",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27956.2,
+                                "y": -17043.7,
+                                "w": 2.2,
+                                "h": 0.4
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56772",
+                              "name": "Vector 8932",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27943.7,
+                                "y": -17035.2,
+                                "w": 12.2,
+                                "h": 9.1
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56773",
+                              "name": "Vector 8933",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27959.2,
+                                "y": -17043.4,
+                                "w": 9.1,
+                                "h": 9.2
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56774",
+                              "name": "Vector 8934",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27969.7,
+                                "y": -17041.8,
+                                "w": 2.9,
+                                "h": 10.0
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56775",
+                              "name": "Vector 8935",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27971.4,
+                                "y": -17038.1,
+                                "w": 6.0,
+                                "h": 2.9
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56776",
+                              "name": "Vector 8936",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27979.7,
+                                "y": -17045.0,
+                                "w": 4.9,
+                                "h": 11.6
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2405:80063;3374:56777",
+                              "name": "Vector 8937",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27981.0,
+                                "y": -17028.5,
+                                "w": 2.2,
+                                "h": 2.4
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f97c7c"
+                                }
+                              ],
+                              "strokeWeight": 2.879999876022339
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I3374:58592;2405:80154;2405:80063;3374:56778",
+                  "name": "Vector",
+                  "type": "VECTOR",
+                  "bbox": {
+                    "x": 27942.7,
+                    "y": -17231.8,
+                    "w": 41.2,
+                    "h": 36.1
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": "#8d7b74"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I3374:58592;2405:80154;2398:78777",
+              "name": "map_handwriting",
+              "type": "INSTANCE",
+              "bbox": {
+                "x": 27746.0,
+                "y": -17099.0,
+                "w": 105.0,
+                "h": 70.0
+              },
+              "children": [
+                {
+                  "id": "I3374:58592;2405:80154;2398:78777;2398:78753",
+                  "name": "Group 2085673760",
+                  "type": "GROUP",
+                  "bbox": {
+                    "x": 27746.6,
+                    "y": -17099.0,
+                    "w": 102.0,
+                    "h": 68.2
+                  },
+                  "children": [
+                    {
+                      "id": "I3374:58592;2405:80154;2398:78777;2398:78754",
+                      "name": "Vector 8996",
+                      "type": "VECTOR",
+                      "bbox": {
+                        "x": 27796.2,
+                        "y": -17099.0,
+                        "w": 52.4,
+                        "h": 44.1
+                      },
+                      "strokes": [
+                        {
+                          "type": "SOLID",
+                          "color": "#897a73"
+                        }
+                      ],
+                      "strokeWeight": 4.0
+                    },
+                    {
+                      "id": "I3374:58592;2405:80154;2398:78777;2398:78755",
+                      "name": "Group 2085673758",
+                      "type": "GROUP",
+                      "bbox": {
+                        "x": 27746.6,
+                        "y": -17054.0,
+                        "w": 65.0,
+                        "h": 23.2
+                      },
+                      "children": [
+                        {
+                          "id": "I3374:58592;2405:80154;2398:78777;2398:78756",
+                          "name": "Group 2085673754",
+                          "type": "GROUP",
+                          "bbox": {
+                            "x": 27746.6,
+                            "y": -17051.9,
+                            "w": 15.7,
+                            "h": 20.2
+                          },
+                          "children": [
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78757",
+                              "name": "Vector 8997",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27746.6,
+                                "y": -17049.5,
+                                "w": 7.0,
+                                "h": 8.0
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78758",
+                              "name": "Vector 8998",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27751.2,
+                                "y": -17050.3,
+                                "w": 5.0,
+                                "h": 7.5
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78759",
+                              "name": "Vector 8999",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27757.9,
+                                "y": -17051.9,
+                                "w": 1.2,
+                                "h": 9.0
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78760",
+                              "name": "Vector 9000",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27758.8,
+                                "y": -17048.5,
+                                "w": 3.5,
+                                "h": 1.2
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78761",
+                              "name": "Vector 9001",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27752.2,
+                                "y": -17039.0,
+                                "w": 7.5,
+                                "h": 7.3
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:80154;2398:78777;2398:78762",
+                          "name": "Group 2085673755",
+                          "type": "GROUP",
+                          "bbox": {
+                            "x": 27765.0,
+                            "y": -17053.3,
+                            "w": 11.7,
+                            "h": 22.4
+                          },
+                          "children": [
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78763",
+                              "name": "Vector 9002",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27765.0,
+                                "y": -17053.3,
+                                "w": 4.0,
+                                "h": 7.9
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78764",
+                              "name": "Vector 9003",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27767.9,
+                                "y": -17050.8,
+                                "w": 6.2,
+                                "h": 3.9
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78765",
+                              "name": "Vector 9004",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27769.7,
+                                "y": -17045.2,
+                                "w": 0.9,
+                                "h": 3.1
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78766",
+                              "name": "Vector 9005",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27766.0,
+                                "y": -17043.0,
+                                "w": 10.7,
+                                "h": 2.3
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78767",
+                              "name": "Vector 9006",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27767.5,
+                                "y": -17039.4,
+                                "w": 7.6,
+                                "h": 8.5
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:80154;2398:78777;2398:78768",
+                          "name": "Group 2085673756",
+                          "type": "GROUP",
+                          "bbox": {
+                            "x": 27783.0,
+                            "y": -17051.0,
+                            "w": 13.7,
+                            "h": 11.6
+                          },
+                          "children": [
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78769",
+                              "name": "Vector 9007",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27783.0,
+                                "y": -17050.4,
+                                "w": 5.4,
+                                "h": 10.9
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78770",
+                              "name": "Vector 9008",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27788.1,
+                                "y": -17044.9,
+                                "w": 3.9,
+                                "h": 3.5
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78771",
+                              "name": "Vector 9009",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27793.7,
+                                "y": -17051.0,
+                                "w": 2.9,
+                                "h": 11.3
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:80154;2398:78777;2398:78772",
+                          "name": "Group 2085673757",
+                          "type": "GROUP",
+                          "bbox": {
+                            "x": 27799.0,
+                            "y": -17054.0,
+                            "w": 12.6,
+                            "h": 16.0
+                          },
+                          "children": [
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78773",
+                              "name": "Vector 9010",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27799.0,
+                                "y": -17054.0,
+                                "w": 8.3,
+                                "h": 7.1
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78774",
+                              "name": "Vector 9011",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27804.5,
+                                "y": -17044.2,
+                                "w": 1.2,
+                                "h": 4.8
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            },
+                            {
+                              "id": "I3374:58592;2405:80154;2398:78777;2398:78775",
+                              "name": "Vector 9012",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27799.9,
+                                "y": -17039.9,
+                                "w": 11.7,
+                                "h": 1.9
+                              },
+                              "strokes": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#897a73"
+                                }
+                              ],
+                              "strokeWeight": 3.5
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "I3374:58592;2405:79826",
+          "name": "stamp",
+          "type": "INSTANCE",
+          "bbox": {
+            "x": 27731.0,
+            "y": -17304.0,
+            "w": 251.0,
+            "h": 150.0
+          },
+          "children": [
+            {
+              "id": "I3374:58592;2405:79826;2393:77875",
+              "name": "stamp_dol_",
+              "type": "INSTANCE",
+              "bbox": {
+                "x": 27736.0,
+                "y": -17291.8,
+                "w": 137.3,
+                "h": 137.3
+              },
+              "children": [
+                {
+                  "id": "I3374:58592;2405:79826;2393:77875;3401:58001",
+                  "name": "frame_stamp",
+                  "type": "BOOLEAN_OPERATION",
+                  "bbox": {
+                    "x": 27736.0,
+                    "y": -17291.8,
+                    "w": 137.3,
+                    "h": 137.3
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "color": "#fffef8"
+                    }
+                  ],
+                  "effects": [
+                    {
+                      "type": "DROP_SHADOW",
+                      "color": "#00000012",
+                      "offset": {
+                        "x": 2.0,
+                        "y": 2.0
+                      },
+                      "radius": 10.0
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "I3374:58592;2405:79826;2393:77875;3401:58002",
+                      "name": "Rectangle 240654559",
+                      "type": "RECTANGLE",
+                      "bbox": {
+                        "x": 27736.0,
+                        "y": -17291.8,
+                        "w": 137.3,
+                        "h": 137.3
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": "#ffffff"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I3374:58592;2405:79826;2393:77875;3401:58003",
+                      "name": "Union",
+                      "type": "BOOLEAN_OPERATION",
+                      "bbox": {
+                        "x": 27749.1,
+                        "y": -17178.8,
+                        "w": 129.0,
+                        "h": 30.1
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": "#d9d9d9"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58004",
+                          "name": "Ellipse 743649",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27788.6,
+                            "y": -17166.5,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58005",
+                          "name": "Ellipse 743647",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27828.1,
+                            "y": -17172.7,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58006",
+                          "name": "Ellipse 743646",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27847.8,
+                            "y": -17175.8,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58007",
+                          "name": "Ellipse 743651",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27768.8,
+                            "y": -17163.3,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58008",
+                          "name": "Ellipse 743648",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27808.3,
+                            "y": -17169.6,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58009",
+                          "name": "Ellipse 743652",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27749.1,
+                            "y": -17160.2,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58010",
+                          "name": "Ellipse 743646",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27866.6,
+                            "y": -17178.8,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I3374:58592;2405:79826;2393:77875;3401:58011",
+                      "name": "Union",
+                      "type": "BOOLEAN_OPERATION",
+                      "bbox": {
+                        "x": 27731.3,
+                        "y": -17297.6,
+                        "w": 130.0,
+                        "h": 30.2
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": "#d9d9d9"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58012",
+                          "name": "Ellipse 743649",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27770.8,
+                            "y": -17285.1,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58013",
+                          "name": "Ellipse 743647",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27810.3,
+                            "y": -17291.4,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58014",
+                          "name": "Ellipse 743646",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27830.0,
+                            "y": -17294.5,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58015",
+                          "name": "Ellipse 743651",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27751.0,
+                            "y": -17282.0,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58016",
+                          "name": "Ellipse 743648",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27790.5,
+                            "y": -17288.3,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58017",
+                          "name": "Ellipse 743653",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27731.3,
+                            "y": -17278.9,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58018",
+                          "name": "Ellipse 743652",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27849.8,
+                            "y": -17297.6,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I3374:58592;2405:79826;2393:77875;3401:58019",
+                      "name": "Union",
+                      "type": "BOOLEAN_OPERATION",
+                      "bbox": {
+                        "x": 27733.3,
+                        "y": -17260.0,
+                        "w": 24.0,
+                        "h": 90.5
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": "#d9d9d9"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58020",
+                          "name": "Ellipse 743649",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27742.6,
+                            "y": -17200.7,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58021",
+                          "name": "Ellipse 743647",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27736.4,
+                            "y": -17240.2,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58022",
+                          "name": "Ellipse 743646",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27733.3,
+                            "y": -17260.0,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58023",
+                          "name": "Ellipse 743651",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27745.8,
+                            "y": -17180.9,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58024",
+                          "name": "Ellipse 743648",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27739.5,
+                            "y": -17220.4,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "I3374:58592;2405:79826;2393:77875;3401:58025",
+                      "name": "Union",
+                      "type": "BOOLEAN_OPERATION",
+                      "bbox": {
+                        "x": 27851.8,
+                        "y": -17278.7,
+                        "w": 24.0,
+                        "h": 90.5
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": "#d9d9d9"
+                        }
+                      ],
+                      "children": [
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58026",
+                          "name": "Ellipse 743649",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27861.2,
+                            "y": -17219.5,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58027",
+                          "name": "Ellipse 743647",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27854.9,
+                            "y": -17259.0,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58028",
+                          "name": "Ellipse 743646",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27851.8,
+                            "y": -17278.7,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58029",
+                          "name": "Ellipse 743651",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27864.3,
+                            "y": -17199.7,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58030",
+                          "name": "Ellipse 743648",
+                          "type": "ELLIPSE",
+                          "bbox": {
+                            "x": 27858.0,
+                            "y": -17239.2,
+                            "w": 11.4,
+                            "h": 11.4
+                          },
+                          "fills": [
+                            {
+                              "type": "SOLID",
+                              "color": "#d9d9d9"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "I3374:58592;2405:79826;2393:77875;3401:58031",
+                  "name": "frame_dol",
+                  "type": "FRAME",
+                  "bbox": {
+                    "x": 27749.7,
+                    "y": -17278.0,
+                    "w": 109.8,
+                    "h": 109.8
+                  },
+                  "layout": {
+                    "mode": "VERTICAL",
+                    "itemSpacing": 10.0,
+                    "primaryAxisAlign": "CENTER",
+                    "counterAxisAlign": "CENTER",
+                    "primarySizing": "FIXED",
+                    "counterSizing": "FIXED",
+                    "sizingH": "FIXED",
+                    "sizingV": "FIXED",
+                    "wrap": "NO_WRAP",
+                    "padding": {
+                      "t": 12.0,
+                      "r": 3.0,
+                      "b": 9.0,
+                      "l": 3.0
+                    }
+                  },
+                  "clipsContent": true,
+                  "fills": [
+                    {
+                      "type": "GRADIENT_LINEAR",
+                      "handlePositions": [
+                        {
+                          "x": 0.5,
+                          "y": -3.0616171314629196e-17
+                        },
+                        {
+                          "x": 0.5,
+                          "y": 0.9999999999999999
+                        },
+                        {
+                          "x": 0.0,
+                          "y": 0.0
+                        }
+                      ],
+                      "stops": [
+                        {
+                          "position": 0.0,
+                          "color": "#ffe0ed"
+                        },
+                        {
+                          "position": 0.2,
+                          "color": "#fffbd1"
+                        },
+                        {
+                          "position": 0.6,
+                          "color": "#eaffd6"
+                        },
+                        {
+                          "position": 1.0,
+                          "color": "#e8f7ff"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "SOLID",
+                      "color": "#e5f4ff"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "I3374:58592;2405:79826;2393:77875;3401:58032",
+                      "name": "dol-rare",
+                      "type": "INSTANCE",
+                      "bbox": {
+                        "x": 27759.9,
+                        "y": -17262.5,
+                        "w": 90.0,
+                        "h": 81.7
+                      },
+                      "children": [
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52558",
+                          "name": "Mask group",
+                          "type": "GROUP",
+                          "bbox": {
+                            "x": 27760.5,
+                            "y": -17264.4,
+                            "w": 89.4,
+                            "h": 84.2
+                          },
+                          "children": [
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52559",
+                              "name": "Vector 9475",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27760.5,
+                                "y": -17264.4,
+                                "w": 89.4,
+                                "h": 84.2
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#ffffff"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52560",
+                              "name": "Polygon 67",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27793.9,
+                                "y": -17228.7,
+                                "w": 22.7,
+                                "h": 51.4
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#fcc8e8"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52561",
+                              "name": "Polygon 88",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27796.1,
+                                "y": -17202.1,
+                                "w": 20.5,
+                                "h": 25.0
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#e1c0ff"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52562",
+                              "name": "Polygon 69",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27794.5,
+                                "y": -17231.1,
+                                "w": 34.9,
+                                "h": 50.2
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#e2c9fd"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52563",
+                              "name": "Polygon 71",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27801.2,
+                                "y": -17235.1,
+                                "w": 31.7,
+                                "h": 42.5
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#bfd9f9"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52564",
+                              "name": "Polygon 72",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27801.2,
+                                "y": -17238.3,
+                                "w": 36.0,
+                                "h": 41.8
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#b2f4f6"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52565",
+                              "name": "Polygon 73",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27801.2,
+                                "y": -17241.3,
+                                "w": 38.4,
+                                "h": 38.4
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#a6f1d2"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52566",
+                              "name": "Polygon 74",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27801.2,
+                                "y": -17244.7,
+                                "w": 42.7,
+                                "h": 37.4
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#d3f4ba"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52567",
+                              "name": "Polygon 75",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27801.2,
+                                "y": -17246.8,
+                                "w": 43.8,
+                                "h": 33.7
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f8f3af"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52568",
+                              "name": "Polygon 76",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27800.1,
+                                "y": -17249.6,
+                                "w": 41.9,
+                                "h": 28.2
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f6d2a0"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52569",
+                              "name": "Polygon 77",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27794.4,
+                                "y": -17262.4,
+                                "w": 47.1,
+                                "h": 34.8
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#fdc8ab"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52570",
+                              "name": "Polygon 78",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27791.3,
+                                "y": -17267.6,
+                                "w": 48.6,
+                                "h": 40.1
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#fdbaba"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52571",
+                              "name": "Polygon 79",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27789.2,
+                                "y": -17267.3,
+                                "w": 42.0,
+                                "h": 39.7
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#fdc8ab"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52572",
+                              "name": "Polygon 70",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27770.9,
+                                "y": -17271.4,
+                                "w": 36.9,
+                                "h": 47.8
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#e2c9fd"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52573",
+                              "name": "Polygon 80",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27759.2,
+                                "y": -17265.1,
+                                "w": 42.0,
+                                "h": 49.9
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#bfd9f9"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52574",
+                              "name": "Polygon 81",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27758.2,
+                                "y": -17259.7,
+                                "w": 42.9,
+                                "h": 47.3
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#b2f4f6"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52575",
+                              "name": "Polygon 82",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27759.6,
+                                "y": -17250.3,
+                                "w": 41.6,
+                                "h": 40.7
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#a6f1d2"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52576",
+                              "name": "Polygon 83",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27761.2,
+                                "y": -17242.8,
+                                "w": 40.0,
+                                "h": 35.1
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#d3f4ba"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52577",
+                              "name": "Polygon 84",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27766.4,
+                                "y": -17235.2,
+                                "w": 37.3,
+                                "h": 31.3
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f8f3af"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52578",
+                              "name": "Polygon 85",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27773.1,
+                                "y": -17227.6,
+                                "w": 35.6,
+                                "h": 30.5
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#f6d2a0"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52579",
+                              "name": "Polygon 86",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27775.5,
+                                "y": -17227.6,
+                                "w": 37.3,
+                                "h": 35.7
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#fdc8ab"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52580",
+                              "name": "Polygon 87",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27777.5,
+                                "y": -17227.6,
+                                "w": 41.7,
+                                "h": 44.8
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#fdbaba"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52581",
+                              "name": "Polygon 68",
+                              "type": "VECTOR",
+                              "bbox": {
+                                "x": 27782.7,
+                                "y": -17280.2,
+                                "w": 40.4,
+                                "h": 54.3
+                              },
+                              "fills": [
+                                {
+                                  "type": "SOLID",
+                                  "color": "#fcc8e8"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52582",
+                          "name": "face",
+                          "type": "GROUP",
+                          "bbox": {
+                            "x": 27794.2,
+                            "y": -17229.8,
+                            "w": 20.4,
+                            "h": 14.1
+                          },
+                          "children": [
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52583",
+                              "name": "Mask group",
+                              "type": "GROUP",
+                              "bbox": {
+                                "x": 27794.2,
+                                "y": -17229.8,
+                                "w": 20.4,
+                                "h": 14.1
+                              },
+                              "effects": [
+                                {
+                                  "type": "INNER_SHADOW",
+                                  "color": "#ffffff52",
+                                  "offset": {
+                                    "x": 0.0,
+                                    "y": -0.9
+                                  },
+                                  "radius": 0.0
+                                }
+                              ],
+                              "children": [
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52584",
+                                  "name": "Union",
+                                  "type": "BOOLEAN_OPERATION",
+                                  "bbox": {
+                                    "x": 27794.2,
+                                    "y": -17229.8,
+                                    "w": 20.4,
+                                    "h": 14.1
+                                  },
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#5bb1b5"
+                                    }
+                                  ],
+                                  "effects": [
+                                    {
+                                      "type": "INNER_SHADOW",
+                                      "color": "#bdacc4",
+                                      "offset": {
+                                        "x": 0.0,
+                                        "y": -0.9
+                                      },
+                                      "radius": 0.0
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52585",
+                                      "name": "Union",
+                                      "type": "BOOLEAN_OPERATION",
+                                      "bbox": {
+                                        "x": 27799.8,
+                                        "y": -17222.3,
+                                        "w": 10.0,
+                                        "h": 5.9
+                                      },
+                                      "fills": [
+                                        {
+                                          "type": "SOLID",
+                                          "color": "#5bb1b5"
+                                        }
+                                      ],
+                                      "effects": [
+                                        {
+                                          "type": "INNER_SHADOW",
+                                          "color": "#bdacc4",
+                                          "offset": {
+                                            "x": 0.0,
+                                            "y": -0.9
+                                          },
+                                          "radius": 0.0
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52586",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "visible": false,
+                                          "bbox": {
+                                            "x": 27796.3,
+                                            "y": -17223.7,
+                                            "w": 17.5,
+                                            "h": 4.9
+                                          },
+                                          "fills": [
+                                            {
+                                              "type": "SOLID",
+                                              "color": "#a98a99"
+                                            }
+                                          ],
+                                          "cornerRadius": 1.035254955291748,
+                                          "effects": [
+                                            {
+                                              "type": "INNER_SHADOW",
+                                              "color": "#c4acb0",
+                                              "offset": {
+                                                "x": 0.0,
+                                                "y": -0.9
+                                              },
+                                              "radius": 0.0
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52587",
+                                          "name": "Vector 9476",
+                                          "type": "VECTOR",
+                                          "bbox": {
+                                            "x": 27799.8,
+                                            "y": -17222.3,
+                                            "w": 10.0,
+                                            "h": 5.9
+                                          },
+                                          "fills": [
+                                            {
+                                              "type": "SOLID",
+                                              "color": "#c7b3bd"
+                                            }
+                                          ],
+                                          "rectangleCornerRadii": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52588",
+                                      "name": "Vector 8502 (Stroke)",
+                                      "type": "VECTOR",
+                                      "bbox": {
+                                        "x": 27794.6,
+                                        "y": -17227.7,
+                                        "w": 6.7,
+                                        "h": 4.7
+                                      },
+                                      "fills": [
+                                        {
+                                          "type": "SOLID",
+                                          "color": "#5bb1b5"
+                                        }
+                                      ],
+                                      "effects": [
+                                        {
+                                          "type": "INNER_SHADOW",
+                                          "color": "#bdacc4",
+                                          "offset": {
+                                            "x": 0.0,
+                                            "y": -0.9
+                                          },
+                                          "radius": 0.0
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52589",
+                                      "name": "Vector 8503 (Stroke)",
+                                      "type": "VECTOR",
+                                      "bbox": {
+                                        "x": 27806.2,
+                                        "y": -17229.9,
+                                        "w": 7.3,
+                                        "h": 5.5
+                                      },
+                                      "fills": [
+                                        {
+                                          "type": "SOLID",
+                                          "color": "#5bb1b5"
+                                        }
+                                      ],
+                                      "effects": [
+                                        {
+                                          "type": "INNER_SHADOW",
+                                          "color": "#bdacc4",
+                                          "offset": {
+                                            "x": 0.0,
+                                            "y": -0.9
+                                          },
+                                          "radius": 0.0
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52590",
+                                  "name": "Union",
+                                  "type": "BOOLEAN_OPERATION",
+                                  "bbox": {
+                                    "x": 27794.2,
+                                    "y": -17229.8,
+                                    "w": 20.4,
+                                    "h": 14.1
+                                  },
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#cf52ca"
+                                    }
+                                  ],
+                                  "children": [
+                                    {
+                                      "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52591",
+                                      "name": "Union",
+                                      "type": "BOOLEAN_OPERATION",
+                                      "bbox": {
+                                        "x": 27799.8,
+                                        "y": -17222.3,
+                                        "w": 10.0,
+                                        "h": 5.9
+                                      },
+                                      "fills": [
+                                        {
+                                          "type": "SOLID",
+                                          "color": "#5bb1b5"
+                                        }
+                                      ],
+                                      "effects": [
+                                        {
+                                          "type": "INNER_SHADOW",
+                                          "color": "#bdacc4",
+                                          "offset": {
+                                            "x": 0.0,
+                                            "y": -0.9
+                                          },
+                                          "radius": 0.0
+                                        }
+                                      ],
+                                      "children": [
+                                        {
+                                          "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52592",
+                                          "name": "Vector",
+                                          "type": "VECTOR",
+                                          "visible": false,
+                                          "bbox": {
+                                            "x": 27796.3,
+                                            "y": -17223.7,
+                                            "w": 17.5,
+                                            "h": 4.9
+                                          },
+                                          "fills": [
+                                            {
+                                              "type": "SOLID",
+                                              "color": "#a98a99"
+                                            }
+                                          ],
+                                          "cornerRadius": 1.035254955291748,
+                                          "effects": [
+                                            {
+                                              "type": "INNER_SHADOW",
+                                              "color": "#c4acb0",
+                                              "offset": {
+                                                "x": 0.0,
+                                                "y": -0.9
+                                              },
+                                              "radius": 0.0
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52593",
+                                          "name": "Vector 9476",
+                                          "type": "VECTOR",
+                                          "bbox": {
+                                            "x": 27799.8,
+                                            "y": -17222.3,
+                                            "w": 10.0,
+                                            "h": 5.9
+                                          },
+                                          "fills": [
+                                            {
+                                              "type": "SOLID",
+                                              "color": "#c7b3bd"
+                                            }
+                                          ],
+                                          "rectangleCornerRadii": [
+                                            0.0,
+                                            0.0,
+                                            0.0,
+                                            0.0
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52594",
+                                      "name": "Vector 8502 (Stroke)",
+                                      "type": "VECTOR",
+                                      "bbox": {
+                                        "x": 27794.6,
+                                        "y": -17227.7,
+                                        "w": 6.7,
+                                        "h": 4.7
+                                      },
+                                      "fills": [
+                                        {
+                                          "type": "SOLID",
+                                          "color": "#5bb1b5"
+                                        }
+                                      ],
+                                      "effects": [
+                                        {
+                                          "type": "INNER_SHADOW",
+                                          "color": "#bdacc4",
+                                          "offset": {
+                                            "x": 0.0,
+                                            "y": -0.9
+                                          },
+                                          "radius": 0.0
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52595",
+                                      "name": "Vector 8503 (Stroke)",
+                                      "type": "VECTOR",
+                                      "bbox": {
+                                        "x": 27806.2,
+                                        "y": -17229.9,
+                                        "w": 7.3,
+                                        "h": 5.5
+                                      },
+                                      "fills": [
+                                        {
+                                          "type": "SOLID",
+                                          "color": "#5bb1b5"
+                                        }
+                                      ],
+                                      "effects": [
+                                        {
+                                          "type": "INNER_SHADOW",
+                                          "color": "#bdacc4",
+                                          "offset": {
+                                            "x": 0.0,
+                                            "y": -0.9
+                                          },
+                                          "radius": 0.0
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52596",
+                                  "name": "Polygon 89",
+                                  "type": "REGULAR_POLYGON",
+                                  "bbox": {
+                                    "x": 27795.8,
+                                    "y": -17236.6,
+                                    "w": 30.7,
+                                    "h": 32.2
+                                  },
+                                  "fills": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#e66ade"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77875;3401:58032;3313:52597",
+                          "name": "highlight",
+                          "type": "VECTOR",
+                          "blendMode": "SCREEN",
+                          "bbox": {
+                            "x": 27774.8,
+                            "y": -17250.9,
+                            "w": 58.9,
+                            "h": 57.0
+                          },
+                          "fills": [
+                            {
+                              "type": "GRADIENT_LINEAR",
+                              "opacity": 0.6000000238418579,
+                              "handlePositions": [
+                                {
+                                  "x": 0.5,
+                                  "y": -3.0616171314629196e-17
+                                },
+                                {
+                                  "x": 0.5,
+                                  "y": 0.9999999999999999
+                                },
+                                {
+                                  "x": 0.0,
+                                  "y": 0.0
+                                }
+                              ],
+                              "stops": [
+                                {
+                                  "position": 0.0,
+                                  "color": "#ffffff4d"
+                                },
+                                {
+                                  "position": 1.0,
+                                  "color": "#ffffff"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "I3374:58592;2405:79826;2393:77923",
+              "name": "stamp_handwrting",
+              "type": "INSTANCE",
+              "bbox": {
+                "x": 27871.0,
+                "y": -17304.0,
+                "w": 110.0,
+                "h": 56.0
+              },
+              "clipsContent": true,
+              "children": [
+                {
+                  "id": "I3374:58592;2405:79826;2393:77923;2393:77606",
+                  "name": "frame",
+                  "type": "FRAME",
+                  "bbox": {
+                    "x": 27871.0,
+                    "y": -17301.0,
+                    "w": 91.0,
+                    "h": 49.5
+                  },
+                  "children": [
+                    {
+                      "id": "I3374:58592;2405:79826;2393:77923;2393:77567",
+                      "name": "처음 보는 돌",
+                      "type": "GROUP",
+                      "bbox": {
+                        "x": 27871.0,
+                        "y": -17299.0,
+                        "w": 84.3,
+                        "h": 46.8
+                      },
+                      "children": [
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77923;2393:77568",
+                          "name": "Vector 9042",
+                          "type": "VECTOR",
+                          "bbox": {
+                            "x": 27871.0,
+                            "y": -17270.6,
+                            "w": 19.0,
+                            "h": 18.5
+                          },
+                          "strokes": [
+                            {
+                              "type": "SOLID",
+                              "color": "#897a73"
+                            }
+                          ],
+                          "strokeWeight": 3.5
+                        },
+                        {
+                          "id": "I3374:58592;2405:79826;2393:77923;2393:77569",
+                          "name": "Group 2085673745",
+                          "type": "GROUP",
+                          "bbox": {
+                            "x": 27896.8,
+                            "y": -17299.0,
+                            "w": 58.5,
+                            "h": 44.0
+                          },
+                          "children": [
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77923;2393:77570",
+                              "name": "Group 2085673746",
+                              "type": "GROUP",
+                              "bbox": {
+                                "x": 27896.8,
+                                "y": -17296.3,
+                                "w": 15.5,
+                                "h": 14.9
+                              },
+                              "children": [
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77571",
+                                  "name": "Vector 9013",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27899.9,
+                                    "y": -17295.4,
+                                    "w": 2.5,
+                                    "h": 4.8
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77572",
+                                  "name": "Vector 9014",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27896.8,
+                                    "y": -17291.9,
+                                    "w": 7.6,
+                                    "h": 10.0
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77573",
+                                  "name": "Vector 9015",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27902.1,
+                                    "y": -17286.7,
+                                    "w": 4.0,
+                                    "h": 3.2
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77574",
+                                  "name": "Vector 9016",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27906.3,
+                                    "y": -17290.6,
+                                    "w": 4.8,
+                                    "h": 2.3
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77575",
+                                  "name": "Vector 9017",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27909.9,
+                                    "y": -17296.3,
+                                    "w": 2.4,
+                                    "h": 14.9
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77923;2393:77576",
+                              "name": "Group 2085673747",
+                              "type": "GROUP",
+                              "bbox": {
+                                "x": 27915.0,
+                                "y": -17296.2,
+                                "w": 8.8,
+                                "h": 14.7
+                              },
+                              "children": [
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77577",
+                                  "name": "Vector 9018",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27915.1,
+                                    "y": -17296.2,
+                                    "w": 5.5,
+                                    "h": 4.4
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77578",
+                                  "name": "Vector 9019",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27915.0,
+                                    "y": -17291.0,
+                                    "w": 8.8,
+                                    "h": 3.3
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77579",
+                                  "name": "Vector 9020",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27916.6,
+                                    "y": -17286.4,
+                                    "w": 6.3,
+                                    "h": 4.9
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77923;2393:77580",
+                              "name": "Group 2085673748",
+                              "type": "GROUP",
+                              "bbox": {
+                                "x": 27930.3,
+                                "y": -17299.0,
+                                "w": 9.4,
+                                "h": 14.3
+                              },
+                              "children": [
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77581",
+                                  "name": "Vector 9021",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27930.6,
+                                    "y": -17299.0,
+                                    "w": 6.4,
+                                    "h": 7.3
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77582",
+                                  "name": "Vector 9022",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27930.3,
+                                    "y": -17295.6,
+                                    "w": 5.5,
+                                    "h": 1.6
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77583",
+                                  "name": "Vector 9023",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27934.2,
+                                    "y": -17289.3,
+                                    "w": 0.8,
+                                    "h": 3.9
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77584",
+                                  "name": "Vector 9024",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27930.3,
+                                    "y": -17285.4,
+                                    "w": 9.4,
+                                    "h": 0.8
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77923;2393:77585",
+                              "name": "Group 2085673749",
+                              "type": "GROUP",
+                              "bbox": {
+                                "x": 27940.6,
+                                "y": -17299.0,
+                                "w": 9.3,
+                                "h": 14.5
+                              },
+                              "children": [
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77586",
+                                  "name": "Vector 9025",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27940.7,
+                                    "y": -17299.0,
+                                    "w": 6.1,
+                                    "h": 3.5
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77587",
+                                  "name": "Vector 9026",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27940.6,
+                                    "y": -17293.0,
+                                    "w": 9.2,
+                                    "h": 1.9
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77588",
+                                  "name": "Vector 9027",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27942.5,
+                                    "y": -17288.0,
+                                    "w": 7.4,
+                                    "h": 3.5
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77923;2393:77589",
+                              "name": "Group 2085673750",
+                              "type": "GROUP",
+                              "bbox": {
+                                "x": 27907.4,
+                                "y": -17276.4,
+                                "w": 12.2,
+                                "h": 21.5
+                              },
+                              "children": [
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77590",
+                                  "name": "Vector 9028",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27909.2,
+                                    "y": -17276.2,
+                                    "w": 6.6,
+                                    "h": 5.5
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77591",
+                                  "name": "Vector 9030",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27913.2,
+                                    "y": -17268.8,
+                                    "w": 0.0,
+                                    "h": 2.7
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77592",
+                                  "name": "Vector 9031",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27908.3,
+                                    "y": -17267.8,
+                                    "w": 10.4,
+                                    "h": 3.7
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77593",
+                                  "name": "Vector 9032",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27910.5,
+                                    "y": -17264.2,
+                                    "w": 9.2,
+                                    "h": 9.1
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77923;2393:77594",
+                              "name": "Group 2085673751",
+                              "type": "GROUP",
+                              "bbox": {
+                                "x": 27921.8,
+                                "y": -17273.7,
+                                "w": 12.5,
+                                "h": 14.8
+                              },
+                              "children": [
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77595",
+                                  "name": "Vector 9033",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27921.8,
+                                    "y": -17272.1,
+                                    "w": 5.5,
+                                    "h": 6.2
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77596",
+                                  "name": "Vector 9034",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27930.3,
+                                    "y": -17273.7,
+                                    "w": 0.8,
+                                    "h": 7.8
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77597",
+                                  "name": "Vector 9035",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27925.7,
+                                    "y": -17263.6,
+                                    "w": 8.6,
+                                    "h": 4.7
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77923;2393:77598",
+                              "name": "Group 2085673752",
+                              "type": "GROUP",
+                              "bbox": {
+                                "x": 27934.2,
+                                "y": -17276.8,
+                                "w": 12.5,
+                                "h": 18.7
+                              },
+                              "children": [
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77599",
+                                  "name": "Vector 9036",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27934.2,
+                                    "y": -17274.5,
+                                    "w": 3.9,
+                                    "h": 5.5
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77600",
+                                  "name": "Vector 9037",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27939.7,
+                                    "y": -17274.5,
+                                    "w": 3.9,
+                                    "h": 1.6
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77601",
+                                  "name": "Vector 9038",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27943.6,
+                                    "y": -17276.8,
+                                    "w": 0.8,
+                                    "h": 6.2
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77602",
+                                  "name": "Vector 9039",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27938.1,
+                                    "y": -17267.5,
+                                    "w": 8.6,
+                                    "h": 9.4
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                }
+                              ]
+                            },
+                            {
+                              "id": "I3374:58592;2405:79826;2393:77923;2393:77603",
+                              "name": "Group 2085673753",
+                              "type": "GROUP",
+                              "bbox": {
+                                "x": 27949.8,
+                                "y": -17278.4,
+                                "w": 5.5,
+                                "h": 18.7
+                              },
+                              "children": [
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77604",
+                                  "name": "Vector 9040",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27949.8,
+                                    "y": -17278.4,
+                                    "w": 5.5,
+                                    "h": 14.0
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                },
+                                {
+                                  "id": "I3374:58592;2405:79826;2393:77923;2393:77605",
+                                  "name": "Vector 9041",
+                                  "type": "VECTOR",
+                                  "bbox": {
+                                    "x": 27953.0,
+                                    "y": -17261.2,
+                                    "w": 0.8,
+                                    "h": 1.6
+                                  },
+                                  "strokes": [
+                                    {
+                                      "type": "SOLID",
+                                      "color": "#897a73"
+                                    }
+                                  ],
+                                  "strokeWeight": 3.202017307281494
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3374:58593",
+      "name": "Text",
+      "type": "FRAME",
+      "bbox": {
+        "x": 27731.0,
+        "y": -16941.0,
+        "w": 335.0,
+        "h": 275.0
+      },
+      "children": [
+        {
+          "id": "3374:58594",
+          "name": "line",
+          "type": "FRAME",
+          "bbox": {
+            "x": 27731.0,
+            "y": -16906.0,
+            "w": 335.0,
+            "h": 240.0
+          },
+          "layout": {
+            "mode": "VERTICAL",
+            "itemSpacing": 40.0,
+            "counterAxisAlign": "MAX",
+            "primarySizing": "FIXED",
+            "counterSizing": "FIXED",
+            "sizingH": "FIXED",
+            "sizingV": "FIXED",
+            "wrap": "NO_WRAP"
+          },
+          "children": [
+            {
+              "id": "3374:58595",
+              "name": "Line",
+              "type": "LINE",
+              "bbox": {
+                "x": 27731.0,
+                "y": -16906.0,
+                "w": 335.0,
+                "h": 0.0
+              },
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": "#dcdad9"
+                }
+              ],
+              "strokeWeight": 0.8933333158493042
+            },
+            {
+              "id": "3374:58596",
+              "name": "Line",
+              "type": "LINE",
+              "bbox": {
+                "x": 27731.0,
+                "y": -16866.0,
+                "w": 335.0,
+                "h": 0.0
+              },
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": "#dcdad9"
+                }
+              ],
+              "strokeWeight": 0.8933333158493042
+            },
+            {
+              "id": "3374:58597",
+              "name": "Line",
+              "type": "LINE",
+              "bbox": {
+                "x": 27731.0,
+                "y": -16826.0,
+                "w": 335.0,
+                "h": 0.0
+              },
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": "#dcdad9"
+                }
+              ],
+              "strokeWeight": 0.8933333158493042
+            },
+            {
+              "id": "3374:58598",
+              "name": "Line",
+              "type": "LINE",
+              "bbox": {
+                "x": 27731.0,
+                "y": -16786.0,
+                "w": 335.0,
+                "h": 0.0
+              },
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": "#dcdad9"
+                }
+              ],
+              "strokeWeight": 0.8933333158493042
+            },
+            {
+              "id": "3374:58599",
+              "name": "Line",
+              "type": "LINE",
+              "bbox": {
+                "x": 27731.0,
+                "y": -16746.0,
+                "w": 335.0,
+                "h": 0.0
+              },
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": "#dcdad9"
+                }
+              ],
+              "strokeWeight": 0.8933333158493042
+            },
+            {
+              "id": "3374:58600",
+              "name": "Line",
+              "type": "LINE",
+              "bbox": {
+                "x": 27731.0,
+                "y": -16706.0,
+                "w": 335.0,
+                "h": 0.0
+              },
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": "#dcdad9"
+                }
+              ],
+              "strokeWeight": 0.8933333158493042
+            },
+            {
+              "id": "3374:58601",
+              "name": "Line",
+              "type": "LINE",
+              "bbox": {
+                "x": 27731.0,
+                "y": -16666.0,
+                "w": 335.0,
+                "h": 0.0
+              },
+              "strokes": [
+                {
+                  "type": "SOLID",
+                  "color": "#dcdad9"
+                }
+              ],
+              "strokeWeight": 0.8933333158493042
+            }
+          ]
+        },
+        {
+          "id": "3374:58602",
+          "name": "text",
+          "type": "FRAME",
+          "bbox": {
+            "x": 27731.0,
+            "y": -16941.0,
+            "w": 335.0,
+            "h": 316.0
+          },
+          "layout": {
+            "mode": "VERTICAL",
+            "itemSpacing": 12.0,
+            "counterSizing": "FIXED",
+            "sizingH": "FIXED",
+            "sizingV": "HUG",
+            "wrap": "NO_WRAP",
+            "padding": {
+              "r": 8.0,
+              "l": 8.0
+            }
+          },
+          "children": [
+            {
+              "id": "3374:58603",
+              "name": "title",
+              "type": "TEXT",
+              "bbox": {
+                "x": 27739.0,
+                "y": -16941.0,
+                "w": 319.0,
+                "h": 23.0
+              },
+              "text": {
+                "characters": "제자리걸음에서 생긴 답답함",
+                "fontFamily": "NanumSquareRound",
+                "fontPostScriptName": "NanumSquareRoundB",
+                "fontWeight": 700,
+                "fontSize": 18.0,
+                "lineHeightPx": 23.399999618530273,
+                "lineHeightPercent": 114.53744506835938,
+                "lineHeightUnit": "FONT_SIZE_%",
+                "letterSpacing": 0.0,
+                "textAlignHorizontal": "LEFT",
+                "textAlignVertical": "TOP",
+                "textAutoResize": "HEIGHT",
+                "color": "#48403c"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": "#48403c"
+                }
+              ]
+            },
+            {
+              "id": "3374:58604",
+              "name": "body",
+              "type": "TEXT",
+              "bbox": {
+                "x": 27739.0,
+                "y": -16906.0,
+                "w": 319.0,
+                "h": 240.0
+              },
+              "text": {
+                "characters": "차근차근 잘 해내고 싶었는데 진도가 안나가서 짜증이 나고 마음이 예민해 졌어요. 그러다 보니 ‘나는 왜 제대로 못하지?’ 하는 생각이 들면서 답답함과 짜증, 무력함이 강하게 밀려왔지만, 그래도 어떻게든 끝까지 해내고 싶었어요. ‘해내지 못하면, 내가 부족한 사람처럼 느껴질 것 같다'는 두려움이 있었어요.",
+                "fontFamily": "NanumSquareRound",
+                "fontPostScriptName": "NanumSquareRoundR",
+                "fontWeight": 400,
+                "fontSize": 15.0,
+                "lineHeightPx": 40.0,
+                "lineHeightPercent": 234.9486083984375,
+                "lineHeightUnit": "PIXELS",
+                "letterSpacing": 0.0,
+                "textAlignHorizontal": "LEFT",
+                "textAlignVertical": "TOP",
+                "textAutoResize": "HEIGHT",
+                "color": "#48403c"
+              },
+              "fills": [
+                {
+                  "type": "SOLID",
+                  "color": "#48403c"
+                }
+              ]
+            },
+            {
+              "id": "3374:58605",
+              "name": "Frame 2087329458",
+              "type": "FRAME",
+              "bbox": {
+                "x": 27739.0,
+                "y": -16654.0,
+                "w": 140.0,
+                "h": 29.0
+              },
+              "layout": {
+                "mode": "HORIZONTAL",
+                "itemSpacing": 8.0,
+                "sizingH": "HUG",
+                "sizingV": "HUG",
+                "wrap": "NO_WRAP"
+              },
+              "children": [
+                {
+                  "id": "3374:58606",
+                  "name": "Frame 2087329456",
+                  "type": "FRAME",
+                  "bbox": {
+                    "x": 27739.0,
+                    "y": -16654.0,
+                    "w": 66.0,
+                    "h": 29.0
+                  },
+                  "layout": {
+                    "mode": "HORIZONTAL",
+                    "itemSpacing": 10.0,
+                    "primaryAxisAlign": "CENTER",
+                    "counterAxisAlign": "CENTER",
+                    "sizingH": "HUG",
+                    "sizingV": "HUG",
+                    "wrap": "NO_WRAP",
+                    "padding": {
+                      "t": 4.0,
+                      "r": 8.0,
+                      "b": 4.0,
+                      "l": 8.0
+                    }
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "opacity": 0.05000000074505806,
+                      "color": "#0000000d"
+                    }
+                  ],
+                  "cornerRadius": 50.0,
+                  "children": [
+                    {
+                      "id": "3374:58607",
+                      "name": "title",
+                      "type": "TEXT",
+                      "bbox": {
+                        "x": 27747.0,
+                        "y": -16650.0,
+                        "w": 50.0,
+                        "h": 21.0
+                      },
+                      "text": {
+                        "characters": "#답답함",
+                        "fontFamily": "NanumSquareRound",
+                        "fontPostScriptName": "NanumSquareRoundR",
+                        "fontWeight": 400,
+                        "fontSize": 15.0,
+                        "lineHeightPx": 21.0,
+                        "lineHeightPercent": 123.3480224609375,
+                        "lineHeightUnit": "FONT_SIZE_%",
+                        "letterSpacing": 0.0,
+                        "textAlignHorizontal": "LEFT",
+                        "textAlignVertical": "TOP",
+                        "textAutoResize": "WIDTH_AND_HEIGHT",
+                        "color": "#48403c"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": "#48403c"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "3374:58608",
+                  "name": "Frame 2087329457",
+                  "type": "FRAME",
+                  "bbox": {
+                    "x": 27813.0,
+                    "y": -16654.0,
+                    "w": 66.0,
+                    "h": 29.0
+                  },
+                  "layout": {
+                    "mode": "HORIZONTAL",
+                    "itemSpacing": 10.0,
+                    "primaryAxisAlign": "CENTER",
+                    "counterAxisAlign": "CENTER",
+                    "sizingH": "HUG",
+                    "sizingV": "HUG",
+                    "wrap": "NO_WRAP",
+                    "padding": {
+                      "t": 4.0,
+                      "r": 8.0,
+                      "b": 4.0,
+                      "l": 8.0
+                    }
+                  },
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "opacity": 0.05000000074505806,
+                      "color": "#0000000d"
+                    }
+                  ],
+                  "cornerRadius": 50.0,
+                  "children": [
+                    {
+                      "id": "3374:58609",
+                      "name": "title",
+                      "type": "TEXT",
+                      "bbox": {
+                        "x": 27821.0,
+                        "y": -16650.0,
+                        "w": 50.0,
+                        "h": 21.0
+                      },
+                      "text": {
+                        "characters": "#통제감",
+                        "fontFamily": "NanumSquareRound",
+                        "fontPostScriptName": "NanumSquareRoundR",
+                        "fontWeight": 400,
+                        "fontSize": 15.0,
+                        "lineHeightPx": 21.0,
+                        "lineHeightPercent": 123.3480224609375,
+                        "lineHeightUnit": "FONT_SIZE_%",
+                        "letterSpacing": 0.0,
+                        "textAlignHorizontal": "LEFT",
+                        "textAlignVertical": "TOP",
+                        "textAutoResize": "WIDTH_AND_HEIGHT",
+                        "color": "#48403c"
+                      },
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "color": "#48403c"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "frameScale": {
+      "scale": 1.0,
+      "baseWidth": 375.0,
+      "method": "bbox-heuristic",
+      "confidence": "high",
+      "fontSizeSamples": 5
+    },
+    "extractedAt": "2026-07-23T23:30:04.205626",
+    "extractorVersion": 2
+  }
+}

@@ -1,0 +1,4528 @@
+{
+  "id": "3401:57568",
+  "name": "background",
+  "type": "FRAME",
+  "bbox": {
+    "x": 27617.3,
+    "y": -17686.0,
+    "w": 562.5,
+    "h": 1218.0
+  },
+  "layout": {
+    "mode": "HORIZONTAL",
+    "itemSpacing": 30.0,
+    "counterAxisSpacing": 30.0,
+    "counterAxisAlign": "CENTER",
+    "primarySizing": "FIXED",
+    "counterSizing": "FIXED",
+    "sizingH": "FIXED",
+    "sizingV": "FIXED",
+    "wrap": "WRAP"
+  },
+  "fills": [
+    {
+      "type": "SOLID",
+      "color": "#f5fcff"
+    }
+  ],
+  "children": [
+    {
+      "id": "3401:57569",
+      "name": "Ellipse 7457",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57570",
+      "name": "Ellipse 7460",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57571",
+      "name": "Ellipse 7461",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57572",
+      "name": "Ellipse 7458",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57573",
+      "name": "Ellipse 7459",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57574",
+      "name": "Ellipse 7462",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57575",
+      "name": "Ellipse 7463",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57576",
+      "name": "Ellipse 7464",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57577",
+      "name": "Ellipse 7465",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57578",
+      "name": "Ellipse 7466",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57579",
+      "name": "Ellipse 7467",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17692.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57580",
+      "name": "Ellipse 7468",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57581",
+      "name": "Ellipse 7469",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57582",
+      "name": "Ellipse 7470",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57583",
+      "name": "Ellipse 7471",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57584",
+      "name": "Ellipse 7472",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57585",
+      "name": "Ellipse 7473",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57586",
+      "name": "Ellipse 7474",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57587",
+      "name": "Ellipse 7475",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57588",
+      "name": "Ellipse 7476",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57589",
+      "name": "Ellipse 7477",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57590",
+      "name": "Ellipse 7478",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17639.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57591",
+      "name": "Ellipse 7479",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57592",
+      "name": "Ellipse 7480",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57593",
+      "name": "Ellipse 7481",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57594",
+      "name": "Ellipse 7482",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57595",
+      "name": "Ellipse 7483",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57596",
+      "name": "Ellipse 7484",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57597",
+      "name": "Ellipse 7485",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57598",
+      "name": "Ellipse 7486",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57599",
+      "name": "Ellipse 7487",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57600",
+      "name": "Ellipse 7488",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57601",
+      "name": "Ellipse 7489",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17587.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57602",
+      "name": "Ellipse 7490",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57603",
+      "name": "Ellipse 7491",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57604",
+      "name": "Ellipse 7492",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57605",
+      "name": "Ellipse 7493",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57606",
+      "name": "Ellipse 7494",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57607",
+      "name": "Ellipse 7495",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57608",
+      "name": "Ellipse 7496",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57609",
+      "name": "Ellipse 7497",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57610",
+      "name": "Ellipse 7498",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57611",
+      "name": "Ellipse 7499",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57612",
+      "name": "Ellipse 7500",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17534.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57613",
+      "name": "Ellipse 7501",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57614",
+      "name": "Ellipse 7502",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57615",
+      "name": "Ellipse 7503",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57616",
+      "name": "Ellipse 7504",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57617",
+      "name": "Ellipse 7505",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57618",
+      "name": "Ellipse 7506",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57619",
+      "name": "Ellipse 7507",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57620",
+      "name": "Ellipse 7508",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57621",
+      "name": "Ellipse 7509",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57622",
+      "name": "Ellipse 7510",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57623",
+      "name": "Ellipse 7511",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17482.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57624",
+      "name": "Ellipse 7512",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57625",
+      "name": "Ellipse 7513",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57626",
+      "name": "Ellipse 7514",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57627",
+      "name": "Ellipse 7515",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57628",
+      "name": "Ellipse 7516",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57629",
+      "name": "Ellipse 7517",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57630",
+      "name": "Ellipse 7518",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57631",
+      "name": "Ellipse 7519",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57632",
+      "name": "Ellipse 7520",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57633",
+      "name": "Ellipse 7521",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57634",
+      "name": "Ellipse 7522",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17429.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57635",
+      "name": "Ellipse 7523",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57636",
+      "name": "Ellipse 7524",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57637",
+      "name": "Ellipse 7525",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57638",
+      "name": "Ellipse 7526",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57639",
+      "name": "Ellipse 7527",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57640",
+      "name": "Ellipse 7528",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57641",
+      "name": "Ellipse 7529",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57642",
+      "name": "Ellipse 7530",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57643",
+      "name": "Ellipse 7531",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57644",
+      "name": "Ellipse 7532",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57645",
+      "name": "Ellipse 7533",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17377.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57646",
+      "name": "Ellipse 7534",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57647",
+      "name": "Ellipse 7535",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57648",
+      "name": "Ellipse 7536",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57649",
+      "name": "Ellipse 7537",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57650",
+      "name": "Ellipse 7538",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57651",
+      "name": "Ellipse 7539",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57652",
+      "name": "Ellipse 7540",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57653",
+      "name": "Ellipse 7541",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57654",
+      "name": "Ellipse 7542",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57655",
+      "name": "Ellipse 7543",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57656",
+      "name": "Ellipse 7544",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17324.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57657",
+      "name": "Ellipse 7545",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57658",
+      "name": "Ellipse 7546",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57659",
+      "name": "Ellipse 7547",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57660",
+      "name": "Ellipse 7548",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57661",
+      "name": "Ellipse 7549",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57662",
+      "name": "Ellipse 7550",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57663",
+      "name": "Ellipse 7551",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57664",
+      "name": "Ellipse 7552",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57665",
+      "name": "Ellipse 7553",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57666",
+      "name": "Ellipse 7554",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57667",
+      "name": "Ellipse 7555",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17272.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57668",
+      "name": "Ellipse 7556",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57669",
+      "name": "Ellipse 7557",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57670",
+      "name": "Ellipse 7558",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57671",
+      "name": "Ellipse 7559",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57672",
+      "name": "Ellipse 7560",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57673",
+      "name": "Ellipse 7561",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57674",
+      "name": "Ellipse 7562",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57675",
+      "name": "Ellipse 7563",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57676",
+      "name": "Ellipse 7564",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57677",
+      "name": "Ellipse 7565",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57678",
+      "name": "Ellipse 7566",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17219.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57679",
+      "name": "Ellipse 7567",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57680",
+      "name": "Ellipse 7568",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57681",
+      "name": "Ellipse 7569",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57682",
+      "name": "Ellipse 7570",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57683",
+      "name": "Ellipse 7571",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57684",
+      "name": "Ellipse 7572",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57685",
+      "name": "Ellipse 7573",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57686",
+      "name": "Ellipse 7574",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57687",
+      "name": "Ellipse 7575",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57688",
+      "name": "Ellipse 7576",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57689",
+      "name": "Ellipse 7577",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17167.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57690",
+      "name": "Ellipse 7578",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57691",
+      "name": "Ellipse 7579",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57692",
+      "name": "Ellipse 7580",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57693",
+      "name": "Ellipse 7581",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57694",
+      "name": "Ellipse 7582",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57695",
+      "name": "Ellipse 7583",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57696",
+      "name": "Ellipse 7584",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57697",
+      "name": "Ellipse 7585",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57698",
+      "name": "Ellipse 7586",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57699",
+      "name": "Ellipse 7587",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57700",
+      "name": "Ellipse 7588",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17114.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57701",
+      "name": "Ellipse 7589",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57702",
+      "name": "Ellipse 7590",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57703",
+      "name": "Ellipse 7591",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57704",
+      "name": "Ellipse 7592",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57705",
+      "name": "Ellipse 7593",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57706",
+      "name": "Ellipse 7594",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57707",
+      "name": "Ellipse 7595",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57708",
+      "name": "Ellipse 7596",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57709",
+      "name": "Ellipse 7597",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57710",
+      "name": "Ellipse 7598",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57711",
+      "name": "Ellipse 7599",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17062.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57712",
+      "name": "Ellipse 7600",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57713",
+      "name": "Ellipse 7601",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57714",
+      "name": "Ellipse 7602",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57715",
+      "name": "Ellipse 7603",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57716",
+      "name": "Ellipse 7604",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57717",
+      "name": "Ellipse 7605",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57718",
+      "name": "Ellipse 7606",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57719",
+      "name": "Ellipse 7607",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57720",
+      "name": "Ellipse 7608",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57721",
+      "name": "Ellipse 7609",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57722",
+      "name": "Ellipse 7610",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -17009.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57723",
+      "name": "Ellipse 7611",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57724",
+      "name": "Ellipse 7612",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57725",
+      "name": "Ellipse 7613",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57726",
+      "name": "Ellipse 7614",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57727",
+      "name": "Ellipse 7615",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57728",
+      "name": "Ellipse 7616",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57729",
+      "name": "Ellipse 7617",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57730",
+      "name": "Ellipse 7618",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57731",
+      "name": "Ellipse 7619",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57732",
+      "name": "Ellipse 7620",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57733",
+      "name": "Ellipse 7621",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -16957.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57734",
+      "name": "Ellipse 7622",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57735",
+      "name": "Ellipse 7623",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57736",
+      "name": "Ellipse 7624",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57737",
+      "name": "Ellipse 7625",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57738",
+      "name": "Ellipse 7626",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57739",
+      "name": "Ellipse 7627",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57740",
+      "name": "Ellipse 7628",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57741",
+      "name": "Ellipse 7629",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57742",
+      "name": "Ellipse 7630",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57743",
+      "name": "Ellipse 7631",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57744",
+      "name": "Ellipse 7632",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -16904.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57745",
+      "name": "Ellipse 7633",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57746",
+      "name": "Ellipse 7634",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57747",
+      "name": "Ellipse 7635",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57748",
+      "name": "Ellipse 7636",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57749",
+      "name": "Ellipse 7637",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57750",
+      "name": "Ellipse 7638",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57751",
+      "name": "Ellipse 7639",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57752",
+      "name": "Ellipse 7640",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57753",
+      "name": "Ellipse 7641",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57754",
+      "name": "Ellipse 7642",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57755",
+      "name": "Ellipse 7643",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -16852.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57756",
+      "name": "Ellipse 7644",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57757",
+      "name": "Ellipse 7645",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57758",
+      "name": "Ellipse 7646",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57759",
+      "name": "Ellipse 7647",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57760",
+      "name": "Ellipse 7648",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57761",
+      "name": "Ellipse 7649",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57762",
+      "name": "Ellipse 7650",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57763",
+      "name": "Ellipse 7651",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57764",
+      "name": "Ellipse 7652",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57765",
+      "name": "Ellipse 7653",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57766",
+      "name": "Ellipse 7654",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -16799.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57767",
+      "name": "Ellipse 7655",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57768",
+      "name": "Ellipse 7656",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57769",
+      "name": "Ellipse 7657",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57770",
+      "name": "Ellipse 7658",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57771",
+      "name": "Ellipse 7659",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57772",
+      "name": "Ellipse 7660",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57773",
+      "name": "Ellipse 7661",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57774",
+      "name": "Ellipse 7662",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57775",
+      "name": "Ellipse 7663",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57776",
+      "name": "Ellipse 7664",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57777",
+      "name": "Ellipse 7665",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -16747.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57778",
+      "name": "Ellipse 7666",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57779",
+      "name": "Ellipse 7667",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57780",
+      "name": "Ellipse 7668",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57781",
+      "name": "Ellipse 7669",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57782",
+      "name": "Ellipse 7670",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57783",
+      "name": "Ellipse 7671",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57784",
+      "name": "Ellipse 7672",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57785",
+      "name": "Ellipse 7673",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57786",
+      "name": "Ellipse 7674",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57787",
+      "name": "Ellipse 7675",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57788",
+      "name": "Ellipse 7676",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -16694.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57789",
+      "name": "Ellipse 7677",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57790",
+      "name": "Ellipse 7678",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57791",
+      "name": "Ellipse 7679",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57792",
+      "name": "Ellipse 7680",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57793",
+      "name": "Ellipse 7681",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57794",
+      "name": "Ellipse 7682",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57795",
+      "name": "Ellipse 7683",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57796",
+      "name": "Ellipse 7684",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57797",
+      "name": "Ellipse 7685",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57798",
+      "name": "Ellipse 7686",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57799",
+      "name": "Ellipse 7687",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -16642.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57800",
+      "name": "Ellipse 7688",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57801",
+      "name": "Ellipse 7689",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57802",
+      "name": "Ellipse 7690",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57803",
+      "name": "Ellipse 7691",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57804",
+      "name": "Ellipse 7692",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57805",
+      "name": "Ellipse 7693",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57806",
+      "name": "Ellipse 7694",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57807",
+      "name": "Ellipse 7695",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57808",
+      "name": "Ellipse 7696",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57809",
+      "name": "Ellipse 7697",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57810",
+      "name": "Ellipse 7698",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -16589.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57811",
+      "name": "Ellipse 7699",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57812",
+      "name": "Ellipse 7700",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57813",
+      "name": "Ellipse 7701",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57814",
+      "name": "Ellipse 7702",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57815",
+      "name": "Ellipse 7703",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57816",
+      "name": "Ellipse 7704",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57817",
+      "name": "Ellipse 7705",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57818",
+      "name": "Ellipse 7706",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57819",
+      "name": "Ellipse 7707",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57820",
+      "name": "Ellipse 7708",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57821",
+      "name": "Ellipse 7709",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -16537.0,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57822",
+      "name": "Ellipse 7710",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27617.3,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57823",
+      "name": "Ellipse 7711",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27669.8,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57824",
+      "name": "Ellipse 7712",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27722.3,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57825",
+      "name": "Ellipse 7713",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27774.8,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57826",
+      "name": "Ellipse 7714",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27827.3,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57827",
+      "name": "Ellipse 7715",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27879.8,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57828",
+      "name": "Ellipse 7716",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27932.3,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57829",
+      "name": "Ellipse 7717",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 27984.8,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57830",
+      "name": "Ellipse 7718",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28037.3,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57831",
+      "name": "Ellipse 7719",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28089.8,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#e8f8ff"
+        }
+      ]
+    },
+    {
+      "id": "3401:57832",
+      "name": "Ellipse 7720",
+      "type": "ELLIPSE",
+      "bbox": {
+        "x": 28142.3,
+        "y": -16484.5,
+        "w": 22.5,
+        "h": 22.5
+      },
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": "#f5fcff"
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "frameScale": {
+      "scale": 1.0,
+      "method": "identity",
+      "confidence": "unknown",
+      "fontSizeSamples": 0
+    },
+    "extractedAt": "2026-07-23T23:29:42.756985",
+    "extractorVersion": 2
+  }
+}

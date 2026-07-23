@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
+import 'features/glossy_stone/glossy_stone_page.dart';
 import 'features/svg_filter_lab/presentation/pages/svg_filter_lab_page.dart';
 
 /// Minimal launcher. The lab is a developer/QA tool, so its entry point is
@@ -27,14 +28,21 @@ class HomePage extends StatelessWidget {
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 24),
-              if (devVisible)
+              if (devVisible) ...<Widget>[
                 FilledButton.icon(
                   onPressed: () => Navigator.of(context)
                       .pushNamed(SvgFilterLabPage.routeName),
                   icon: const Icon(Icons.open_in_new),
                   label: const Text('Open SVG Filter Lab'),
-                )
-              else
+                ),
+                const SizedBox(height: 12),
+                FilledButton.tonalIcon(
+                  onPressed: () => Navigator.of(context)
+                      .pushNamed(GlossyStonePage.routeName),
+                  icon: const Icon(Icons.diamond_outlined),
+                  label: const Text('Glossy Stone (Figma)'),
+                ),
+              ] else
                 const Text(
                   '이 테스트 화면은 debug/profile 빌드에서만 열립니다.',
                   textAlign: TextAlign.center,

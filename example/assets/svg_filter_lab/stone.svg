@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="82" viewBox="0 0 90 82" fill="none">
+<g id="dol-rare">
+<g id="Mask group">
+<mask id="mask0_0_433" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="7" y="4" width="74" height="71">
+<path id="Vector 9475" d="M34.0812 10.731L42.3398 19.5646L48.4954 6.26964L67.1678 4.5789L79.0672 17.944L80.3403 34.3425L67.7984 57.7549L49.0626 74.542L24.7119 63.023L7.10699 42.9181L9.28033 19.2469L22.1274 10.3058L34.0812 10.731Z" fill="white" />
+</mask>
+<g mask="url(#mask0_0_433)">
+<path id="Polygon 67" d="M41.3022 34.8911L56.7156 82.9803L41.2866 84.5701L41.3022 34.8911Z" fill="#FCC8E8" />
+<path id="Polygon 88" d="M49.4857 60.9768L56.7141 82.9796L39.3878 83.8156L49.4857 60.9768Z" fill="#E1C0FF" />
+<path id="Polygon 69" d="M41.2992 34.8909L69.5155 74.6355L56.1528 81.6509L41.2992 34.8909Z" fill="#E2C9FD" />
+<path id="Polygon 71" d="M41.3032 34.8906L71.0926 58.5986L63.8583 67.299L41.3032 34.8906Z" fill="#BFD9F9" />
+<path id="Polygon 72" d="M41.3032 34.8906L73.8199 48.2628L70.6041 58.7131L41.3032 34.8906Z" fill="#B2F4F6" />
+<path id="Polygon 73" d="M41.3032 34.8906L77.2663 40.9902L74.4282 48.6586L41.3032 34.8906Z" fill="#A6F1D2" />
+<path id="Polygon 74" d="M41.3032 34.8906L80.7218 31.5609L77.8746 41.386L41.3032 34.8906Z" fill="#D3F4BA" />
+<path id="Polygon 75" d="M41.3032 34.8906L81.0068 21.7987L81.8185 31.842L41.3032 34.8906Z" fill="#F8F3AF" />
+<path id="Polygon 76" d="M41.3018 34.8881L77.8699 12.8378L81.0042 21.7974L41.3018 34.8881Z" fill="#F6D2A0" />
+<path id="Polygon 77" d="M41.3025 34.8894L74.8725 0.0776421L79.8233 12.3808L41.3025 34.8894Z" fill="#FDC8AB" />
+<path id="Polygon 78" d="M41.2973 34.8907L63.1668 -1.48316L73.7661 1.95296L41.2973 34.8907Z" fill="#FDBABA" />
+<path id="Polygon 79" d="M41.2999 34.8902L50.1091 -0.0339621L62.1827 0.902439L41.2999 34.8902Z" fill="#FDC8AB" />
+<path id="Polygon 70" d="M41.3002 34.8914L11.0027 -0.745436L23.6922 -8.97678L41.3002 34.8914Z" fill="#E2C9FD" />
+<path id="Polygon 80" d="M41.3032 34.8906L-0.679627 9.73576L13.5038 2.0965L41.3032 34.8906Z" fill="#BFD9F9" />
+<path id="Polygon 81" d="M41.3032 34.8906L3.03561 25.5606L5.77197 13.0684L41.3032 34.8906Z" fill="#B2F4F6" />
+<path id="Polygon 82" d="M41.3032 34.8906L3.47879 36.2291L6.20609 25.8935L41.3032 34.8906Z" fill="#A6F1D2" />
+<path id="Polygon 83" d="M41.3032 34.8906L6.11551 47.4598L7.01788 35.9368L41.3032 34.8906Z" fill="#D3F4BA" />
+<path id="Polygon 84" d="M41.2969 34.8926L16.0732 56.9723L6.47957 46.8364L41.2969 34.8926Z" fill="#F8F3AF" />
+<path id="Polygon 85" d="M41.2991 34.8915L21.5318 64.8474L15.5867 57.0866L41.2991 34.8915Z" fill="#F6D2A0" />
+<path id="Polygon 86" d="M41.3034 34.8904L30.1803 68.7424L22.6409 62.972L41.3034 34.8904Z" fill="#FDC8AB" />
+<path id="Polygon 87" d="M41.2996 34.891L41.6156 75.7533L29.318 69.4838L41.2996 34.891Z" fill="#FDBABA" />
+<path id="Polygon 68" d="M41.2973 34.8917L53.4503 -12.1289L22.8241 -10.8634L41.2973 34.8917Z" fill="#FCC8E8" />
+</g>
+</g>
+<g id="highlight" style="mix-blend-mode:screen">
+<path d="M37.2196 18.6958L43.0603 21.4751L52.2021 16.2159L62.092 18.5634L68.014 32.7377L58.7226 48.4086L48.2168 63.3269L34.2221 56.7549L26.2135 51.3716L19.4791 42.5762L21.3648 30.7193L28.6294 19.6749L37.2196 18.6958Z" fill="url(#paint0_linear_0_433)" fill-opacity="0.6" />
+</g>
+</g>
+<defs>
+<filter id="filter0_i_0_433" x="34.7499" y="33.5737" width="18.685" height="11.9226" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dy="-0.941176" />
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1" />
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.32 0" />
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_433" />
+</filter>
+<linearGradient id="paint0_linear_0_433" x1="38.9556" y1="17.2506" x2="49.692" y2="62.9805" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.3" />
+<stop offset="1" stop-color="white" />
+</linearGradient>
+</defs>
+</svg>

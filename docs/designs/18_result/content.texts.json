@@ -1,0 +1,184 @@
+{
+  "frameScale": {
+    "scale": 1.0,
+    "baseWidth": 375.0,
+    "method": "bbox-heuristic",
+    "confidence": "high",
+    "fontSizeSamples": 5
+  },
+  "texts": [
+    {
+      "id": "3374:58591",
+      "path": "Content / Date",
+      "characters": "7월 14일 화요일",
+      "fontFamily": "NanumSquareRound",
+      "fontWeight": 700,
+      "fontSize": 24.0,
+      "lineHeightPx": 31.19999885559082,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0.0,
+      "textAlignHorizontal": "LEFT",
+      "color": "#48403c",
+      "fakeBold": {
+        "strokeWidth": 0.20000001788139343,
+        "strokeColor": "#48403c",
+        "fillColor": "#48403c",
+        "strokeAlign": "OUTSIDE",
+        "confidence": "high",
+        "reason": "thin stroke + colors match",
+        "hint": "fake-bold — Flutter 구현: FakeBoldText(data, style: ..., strokeWidth: 0.20000001788139343)"
+      },
+      "parentLayout": {
+        "mode": "VERTICAL",
+        "itemSpacing": 28.0,
+        "counterAxisAlign": "CENTER",
+        "counterSizing": "FIXED",
+        "sizingH": "FIXED",
+        "sizingV": "HUG",
+        "wrap": "NO_WRAP",
+        "padding": {
+          "t": 20.0,
+          "r": 20.0,
+          "b": 100.0,
+          "l": 20.0
+        }
+      },
+      "bbox": {
+        "x": 27731.0,
+        "y": -17363.0,
+        "w": 335.0,
+        "h": 31.0
+      }
+    },
+    {
+      "id": "3374:58603",
+      "path": "Content / Text / text / title",
+      "characters": "제자리걸음에서 생긴 답답함",
+      "fontFamily": "NanumSquareRound",
+      "fontWeight": 700,
+      "fontSize": 18.0,
+      "lineHeightPx": 23.399999618530273,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0.0,
+      "textAlignHorizontal": "LEFT",
+      "color": "#48403c",
+      "parentLayout": {
+        "mode": "VERTICAL",
+        "itemSpacing": 12.0,
+        "counterSizing": "FIXED",
+        "sizingH": "FIXED",
+        "sizingV": "HUG",
+        "wrap": "NO_WRAP",
+        "padding": {
+          "r": 8.0,
+          "l": 8.0
+        }
+      },
+      "bbox": {
+        "x": 27739.0,
+        "y": -16941.0,
+        "w": 319.0,
+        "h": 23.0
+      }
+    },
+    {
+      "id": "3374:58604",
+      "path": "Content / Text / text / body",
+      "characters": "차근차근 잘 해내고 싶었는데 진도가 안나가서 짜증이 나고 마음이 예민해 졌어요. 그러다 보니 ‘나는 왜 제대로 못하지?’ 하는 생각이 들면서 답답함과 짜증, 무력함이 강하게 밀려왔지만, 그래도 어떻게든 끝까지 해내고 싶었어요. ‘해내지 못하면, 내가 부족한 사람처럼 느껴질 것 같다'는 두려움이 있었어요.",
+      "fontFamily": "NanumSquareRound",
+      "fontWeight": 400,
+      "fontSize": 15.0,
+      "lineHeightPx": 40.0,
+      "lineHeightUnit": "PIXELS",
+      "letterSpacing": 0.0,
+      "textAlignHorizontal": "LEFT",
+      "color": "#48403c",
+      "parentLayout": {
+        "mode": "VERTICAL",
+        "itemSpacing": 12.0,
+        "counterSizing": "FIXED",
+        "sizingH": "FIXED",
+        "sizingV": "HUG",
+        "wrap": "NO_WRAP",
+        "padding": {
+          "r": 8.0,
+          "l": 8.0
+        }
+      },
+      "bbox": {
+        "x": 27739.0,
+        "y": -16906.0,
+        "w": 319.0,
+        "h": 240.0
+      }
+    },
+    {
+      "id": "3374:58607",
+      "path": "Content / Text / text / Frame 2087329458 / Frame 2087329456 / title",
+      "characters": "#답답함",
+      "fontFamily": "NanumSquareRound",
+      "fontWeight": 400,
+      "fontSize": 15.0,
+      "lineHeightPx": 21.0,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0.0,
+      "textAlignHorizontal": "LEFT",
+      "color": "#48403c",
+      "parentLayout": {
+        "mode": "HORIZONTAL",
+        "itemSpacing": 10.0,
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "sizingH": "HUG",
+        "sizingV": "HUG",
+        "wrap": "NO_WRAP",
+        "padding": {
+          "t": 4.0,
+          "r": 8.0,
+          "b": 4.0,
+          "l": 8.0
+        }
+      },
+      "bbox": {
+        "x": 27747.0,
+        "y": -16650.0,
+        "w": 50.0,
+        "h": 21.0
+      }
+    },
+    {
+      "id": "3374:58609",
+      "path": "Content / Text / text / Frame 2087329458 / Frame 2087329457 / title",
+      "characters": "#통제감",
+      "fontFamily": "NanumSquareRound",
+      "fontWeight": 400,
+      "fontSize": 15.0,
+      "lineHeightPx": 21.0,
+      "lineHeightUnit": "FONT_SIZE_%",
+      "letterSpacing": 0.0,
+      "textAlignHorizontal": "LEFT",
+      "color": "#48403c",
+      "parentLayout": {
+        "mode": "HORIZONTAL",
+        "itemSpacing": 10.0,
+        "primaryAxisAlign": "CENTER",
+        "counterAxisAlign": "CENTER",
+        "sizingH": "HUG",
+        "sizingV": "HUG",
+        "wrap": "NO_WRAP",
+        "padding": {
+          "t": 4.0,
+          "r": 8.0,
+          "b": 4.0,
+          "l": 8.0
+        }
+      },
+      "bbox": {
+        "x": 27821.0,
+        "y": -16650.0,
+        "w": 50.0,
+        "h": 21.0
+      }
+    }
+  ]
+}

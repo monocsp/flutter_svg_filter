@@ -9,6 +9,12 @@ class LabAssets {
   static const String basicShapes = '$_svgDir/basic_shapes.svg';
   static const String testPhoto = '$_svgDir/test_photo.jpg';
 
+  // Figma glossy-stone screen (from node 3374-58588 / 3374-58592).
+  static const String diaryContent = '$_svgDir/diary_content.png';
+  static const String stonePng = '$_svgDir/stone.png'; // rainbow heart, NO face
+  static const String stoneFacePng = '$_svgDir/stone_face.png'; // face overlay
+  static const String glossShader = '$_shaderDir/gloss.frag';
+
   static const String svgGaussianBlur = '$_svgDir/svg_gaussian_blur.svg';
   static const String svgColorMatrix = '$_svgDir/svg_color_matrix.svg';
   static const String svgGooey = '$_svgDir/svg_gooey_filter.svg';

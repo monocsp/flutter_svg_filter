@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "extractedAt": "2026-07-23T23:30:04.214172",
+  "fileKey": "6AjPJmkoDHz7TWQ0tvcHgL",
+  "rootNodeId": "3374:58588",
+  "rootName": "18_result",
+  "tool": "extract_doc.dart",
+  "frames": [
+    {
+      "name": "background",
+      "id": "3401:57568",
+      "imageFile": "background.png",
+      "treeFile": "background.tree.json",
+      "mdFile": "background.md",
+      "textsFile": "background.texts.json",
+      "typographyFile": "background.typography.md",
+      "scale": 2.0,
+      "width": 563,
+      "height": 1218,
+      "warning": null,
+      "requiresDecomp": false
+    },
+    {
+      "name": "Content",
+      "id": "3374:58590",
+      "imageFile": "content.png",
+      "treeFile": "content.tree.json",
+      "mdFile": "content.md",
+      "textsFile": "content.texts.json",
+      "typographyFile": "content.typography.md",
+      "scale": 2.0,
+      "width": 375,
+      "height": 817,
+      "warning": null,
+      "requiresDecomp": false
+    }
+  ]
+}

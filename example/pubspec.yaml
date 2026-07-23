@@ -47,3 +47,4 @@ flutter:
   shaders:
     - shaders/svg_filter_lab/grain.frag
     - shaders/svg_filter_lab/displacement.frag
+    - shaders/svg_filter_lab/gloss.frag
