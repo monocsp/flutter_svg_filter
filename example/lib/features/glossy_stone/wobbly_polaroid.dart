@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../svg_filter_lab/lab_assets.dart';
 import 'sparkle_painter.dart';
+import 'wobble_kick.dart';
 
 /// Sparkle sites over the "찾았다!" / red-X area, in fractional coordinates of
 /// the polaroid box (which includes the drop-shadow margin).
@@ -37,11 +38,20 @@ class _WobblyPolaroidState extends State<WobblyPolaroid>
   // Pivot at the tape (top of the photo), so it swings from the wall.
   static const Alignment _tapePivot = Alignment(0.11, -0.80);
 
+  // Touch "kick": a damped response added on tap, whose FORM depends on where
+  // you touched (worked out with Codex). Rotation dominates side/corner taps;
+  // a vertical bounce + tiny scale pop dominate central taps. Starts far in the
+  // past so there is no kick until the photo is actually touched.
+  double _t0 = -1000;
+  WobbleKick _kick = WobbleKick.none;
+
   @override
   void initState() {
     super.initState();
-    _c = AnimationController(vsync: this, duration: const Duration(seconds: 120))
-      ..repeat();
+    _c = AnimationController(
+      vsync: this,
+      duration: const Duration(seconds: 120),
+    )..repeat();
     _seconds = _c.drive(Tween<double>(begin: 0, end: 120));
   }
 
@@ -51,35 +61,77 @@ class _WobblyPolaroidState extends State<WobblyPolaroid>
     super.dispose();
   }
 
+  void _onTapDown(TapDownDetails details) {
+    // The wobble form depends on where the photo was touched, like flicking a
+    // real hanging photo: torque grows with the lever arm from the tape pivot.
+    final Size? box = context.size;
+    if (box == null) return;
+    final double fx = (details.localPosition.dx / box.width).clamp(0.0, 1.0);
+    final double fy = (details.localPosition.dy / box.height).clamp(0.0, 1.0);
+    setState(() {
+      _t0 = _seconds.value;
+      _kick = WobbleKick.fromTap(fx, fy);
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     return RepaintBoundary(
-      child: AnimatedBuilder(
-        animation: _c,
-        builder: (BuildContext context, Widget? child) {
-          final double t = _seconds.value;
-          // Subtle compound sway (~1.5° peak).
-          final double angle =
-              0.020 * math.sin(t * 1.7) + 0.008 * math.sin(t * 2.9 + 1.0);
-          return Transform.rotate(
-            angle: angle,
-            alignment: _tapePivot,
-            child: child,
-          );
-        },
-        child: Stack(
-          fit: StackFit.expand,
-          children: <Widget>[
-            Image.asset(LabAssets.polaroid, fit: BoxFit.fill),
-            CustomPaint(
-              painter: SparklePainter(
-                repaint: _c,
-                time: _seconds,
-                specs: _kFoundSparkles,
-                baseSize: 7.0,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTapDown: _onTapDown,
+        child: AnimatedBuilder(
+          animation: _c,
+          builder: (BuildContext context, Widget? child) {
+            final double t = _seconds.value;
+            // Subtle idle compound sway (~1.5° peak).
+            double angle =
+                0.020 * math.sin(t * 1.7) + 0.008 * math.sin(t * 2.9 + 1.0);
+            // Damped touch kick whose form was set from the tap position:
+            // rotation (cos, kicks immediately) for side taps, a vertical bounce
+            // + tiny scale pop (sin, eases in) for central taps.
+            double bob = 0;
+            double scale = 1.0;
+            final double dt = t - _t0;
+            if (dt >= 0 && dt < 6) {
+              angle +=
+                  _kick.ampR *
+                  math.exp(-_kick.decayR * dt) *
+                  math.cos(_kick.freqR * dt);
+              bob =
+                  _kick.ampB *
+                  math.exp(-_kick.decayB * dt) *
+                  math.sin(_kick.freqB * dt);
+              scale =
+                  1.0 + _kick.ampS * math.exp(-5.0 * dt) * math.sin(15.0 * dt);
+            }
+            return Transform.translate(
+              offset: Offset(0, bob),
+              child: Transform.scale(
+                scale: scale,
+                alignment: _tapePivot,
+                child: Transform.rotate(
+                  angle: angle,
+                  alignment: _tapePivot,
+                  child: child,
+                ),
               ),
-            ),
-          ],
+            );
+          },
+          child: Stack(
+            fit: StackFit.expand,
+            children: <Widget>[
+              Image.asset(LabAssets.polaroid, fit: BoxFit.fill),
+              CustomPaint(
+                painter: SparklePainter(
+                  repaint: _c,
+                  time: _seconds,
+                  specs: _kFoundSparkles,
+                  baseSize: 7.0,
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );

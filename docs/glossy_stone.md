@@ -40,6 +40,12 @@ Entry: home → **Glossy Stone (Figma)**, route `/debug/glossy-stone`
    the **tape** pivot, and `SparklePainter` twinkles a small cluster of 4-point
    gold/white stars on the **"찾았다!" / red-X** spot (riding along with the
    photo). Both are subtle and loop.
+7. **Touch interaction** — tapping the photo adds a damped "kick" whose *form
+   depends on where you touched* (`WobbleKick.fromTap`, worked out with Codex):
+   side/corner taps swing it toward the finger (bigger + lingering the lower you
+   press), central taps give a vertical bounce + tiny scale pop instead, and
+   taps near the tape barely move it. The mapping is a pure, unit-tested function
+   (`test/wobble_kick_test.dart`).
 
 ## Verified with Codex
 
