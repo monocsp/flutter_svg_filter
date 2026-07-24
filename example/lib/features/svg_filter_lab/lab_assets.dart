@@ -17,6 +17,10 @@ class LabAssets {
   static const String polaroid = '$_svgDir/polaroid.png'; // taped photo + shadow
   static const String stonePng = '$_svgDir/stone.png'; // rainbow heart, NO face
   static const String stoneFacePng = '$_svgDir/stone_face.png'; // face overlay
+  // Rainbow gem authored with REAL SVG <filter> effects (feSpecularLighting,
+  // feTurbulence/feDisplacementMap, animated sheen + sparkles), rendered
+  // natively by full_svg_flutter. Includes its own face.
+  static const String gem = '$_svgDir/gem.svg';
   static const String glossShader = '$_shaderDir/gloss.frag';
 
   static const String svgGaussianBlur = '$_svgDir/svg_gaussian_blur.svg';

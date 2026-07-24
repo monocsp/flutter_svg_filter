@@ -6,6 +6,25 @@ low-poly heart **stone** (node `3374-58592`) into a live, glossy, sparkling gem.
 Entry: home → **Glossy Stone (Figma)**, route `/debug/glossy-stone`
 (or boot straight in with `flutter run --dart-define=GLOSS_HOME=true`).
 
+## Update — the stone now uses REAL SVG `<filter>` effects
+
+The stone's gloss/sparkle was first done with a Flutter **fragment shader**
+(`gloss.frag`, still in the repo as the "native" alternative). It has since been
+**re-authored as genuine SVG `<filter>`** and is rendered natively — the current
+`SvgFilterGem` widget renders `assets/svg_filter_lab/gem.svg` with
+**`full_svg_flutter`** (added for this — a 2026 package that executes the full
+SVG filter stack *and* SMIL/CSS animation entirely inside Flutter's painter, **no
+WebView, no shaders**; verified working here where `flutter_svg` ignores filters).
+
+`gem.svg` is a rainbow low-poly heart whose shine and shimmer are pure SVG
+filters: `feSpecularLighting` (animated `feDistantLight` azimuth) for the 3-D
+gloss, `feTurbulence` + `feDisplacementMap` for refraction, `feColorMatrix
+luminanceToAlpha` + `feComponentTransfer` for pearly shimmer, a `feColorMatrix
+saturate` + `feComponentTransfer` pastel grade, a `feGaussianBlur`/`feFlood`
+colour halo, an **SMIL-animated sheen sweep**, and **CSS-`@keyframes` sparkles**.
+The gem was tuned with Codex (crispness + pastel grade). The face is drawn on top
+(unfiltered) and the wobble/touch stays Flutter (interaction, not a filter).
+
 ## How it was built
 
 1. **Fetch** — pulled the frame + stone from Figma with the `figma-sync` skill

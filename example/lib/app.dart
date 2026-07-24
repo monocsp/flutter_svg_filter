@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'features/glossy_stone/glossy_stone_page.dart';
+import 'features/glossy_stone/svg_filter_native_test.dart';
 import 'features/svg_filter_lab/presentation/pages/svg_filter_lab_page.dart';
 import 'home_page.dart';
 
@@ -21,13 +22,16 @@ class SvgFilterLabApp extends StatelessWidget {
       theme: ThemeData(useMaterial3: true, colorScheme: scheme),
       // Dev affordance: `--dart-define=GLOSS_HOME=true` boots straight into the
       // glossy-stone screen (default stays the normal home).
-      initialRoute: const bool.fromEnvironment('GLOSS_HOME')
+      initialRoute: const bool.fromEnvironment('SVG_TEST')
+          ? SvgFilterNativeTest.routeName
+          : const bool.fromEnvironment('GLOSS_HOME')
           ? GlossyStonePage.routeName
           : '/',
       routes: <String, WidgetBuilder>{
         '/': (_) => const HomePage(),
         SvgFilterLabPage.routeName: (_) => const SvgFilterLabPage(),
         GlossyStonePage.routeName: (_) => const GlossyStonePage(),
+        SvgFilterNativeTest.routeName: (_) => const SvgFilterNativeTest(),
       },
     );
   }

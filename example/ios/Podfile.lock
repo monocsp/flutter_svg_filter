@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - quickjs_engine (0.1.0):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - quickjs_engine (from `.symlinks/plugins/quickjs_engine/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  quickjs_engine:
+    :path: ".symlinks/plugins/quickjs_engine/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  quickjs_engine: 5549178d16b51c5ec5188363f9c3adaaccea8f50
+
+PODFILE CHECKSUM: 3c63482e143d1b91d2d2560aee9fb04ecc74ac7e
+
+COCOAPODS: 1.16.2

@@ -290,3 +290,14 @@ SVG 내부 <filter> 태그를 "그대로" 실행해야 한다면 WebView 또는 
 > **SVG 내부의 `<filter>` 태그를 그대로 실행해야 한다면 WebView 또는 별도의 SVG 런타임을 검토해야 한다.**
 
 이 PoC의 실제 테스트 결과는 위 결론과 일치합니다.
+
+### 추가 발견 (2026-07) — 네이티브 SVG 필터 런타임
+
+위 "별도의 SVG 런타임"에 해당하는 실제 옵션을 확인했습니다: **`full_svg_flutter`** 패키지는
+**WebView·셰이더 없이** Flutter 페인터 안에서 SVG `<filter>` 17종(feGaussianBlur·feColorMatrix·
+feTurbulence·feDisplacementMap·feSpecularLighting 등)과 **SMIL/CSS 애니메이션**을 직접 실행합니다.
+`docs/glossy_stone.md`의 보석은 이 방식으로 **진짜 SVG 필터**로 다시 구현했습니다(시뮬레이터에서
+gooey 융합·feGaussianBlur·무빙 sheen·sparkle 동작 확인). 단, 매우 신생 패키지이므로 저사양/구형
+기기·다중 인스턴스 성능은 별도 검증이 필요합니다. 리터럴 SVG 필터가 꼭 필요하면
+**① `full_svg_flutter`(네이티브) → ② WebView** 순으로 검토하고, 순수 실시간/인터랙션 효과는
+여전히 Fragment Shader/Canvas가 더 가볍고 제어가 쉽습니다.
