@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../svg_filter_lab/lab_assets.dart';
 import 'glossy_stone.dart';
+import 'wobbly_polaroid.dart';
 
 /// Figma frame `3374-58588` reproduced. Per the request, text/fonts are not
 /// rebuilt — the design frame is shown as-is (the exported PNG) and the **stone**
@@ -23,6 +24,12 @@ class GlossyStonePage extends StatelessWidget {
   static const double _stoneW = 90;
   static const double _stoneH = 81.7;
 
+  // Polaroid render bounds (incl. drop shadow) in design space.
+  static const double _polLeft = 107.2;
+  static const double _polTop = 137.0;
+  static const double _polW = 253.2;
+  static const double _polH = 293.1;
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -40,9 +47,19 @@ class GlossyStonePage extends StatelessWidget {
             height: _frameH,
             child: Stack(
               children: <Widget>[
-                // The design frame, exactly as exported from Figma.
+                // The design frame with the polaroid erased (so the animated
+                // one below can wobble without the static one showing through).
                 Positioned.fill(
-                  child: Image.asset(LabAssets.diaryContent, fit: BoxFit.fill),
+                  child: Image.asset(LabAssets.diaryContentClean, fit: BoxFit.fill),
+                ),
+                // The taped "땅속 지도" polaroid, gently swaying, with a sparkle
+                // on the "찾았다!" spot.
+                const Positioned(
+                  left: _polLeft,
+                  top: _polTop,
+                  width: _polW,
+                  height: _polH,
+                  child: WobblyPolaroid(),
                 ),
                 // The live glossy stone, overlaying the static one in the stamp.
                 const Positioned(

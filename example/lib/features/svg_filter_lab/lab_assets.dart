@@ -11,6 +11,10 @@ class LabAssets {
 
   // Figma glossy-stone screen (from node 3374-58588 / 3374-58592).
   static const String diaryContent = '$_svgDir/diary_content.png';
+  // Same frame but with the polaroid ("땅속 지도") erased, so the animated,
+  // wobbling polaroid can be overlaid without the static one showing through.
+  static const String diaryContentClean = '$_svgDir/diary_content_clean.png';
+  static const String polaroid = '$_svgDir/polaroid.png'; // taped photo + shadow
   static const String stonePng = '$_svgDir/stone.png'; // rainbow heart, NO face
   static const String stoneFacePng = '$_svgDir/stone_face.png'; // face overlay
   static const String glossShader = '$_shaderDir/gloss.frag';

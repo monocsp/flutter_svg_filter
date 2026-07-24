@@ -32,6 +32,14 @@ Entry: home → **Glossy Stone (Figma)**, route `/debug/glossy-stone`
 5. **Composition** — `GlossyStonePage` shows the exported design frame as-is
    (text/fonts not rebuilt, per the request) and overlays the animated
    `GlossyStone` at the stone's exact bbox `(48.9, 120.5) 90×81.7` in the 375×817 frame.
+6. **Wobbling polaroid + "찾았다" sparkle** — the taped "땅속 지도" polaroid
+   (node `rare`) is exported to a transparent PNG (`polaroid.png`, incl. its drop
+   shadow via `absoluteRenderBounds`) and erased from the frame background
+   (`diary_content_clean.png`, transparent where the polaroid was) so it can be
+   overlaid live. `WobblyPolaroid` gently sways it (~1.5° compound sine) around
+   the **tape** pivot, and `SparklePainter` twinkles a small cluster of 4-point
+   gold/white stars on the **"찾았다!" / red-X** spot (riding along with the
+   photo). Both are subtle and loop.
 
 ## Verified with Codex
 
