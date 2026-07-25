@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../svg_filter_lab/lab_assets.dart';
-import 'svg_filter_gem.dart';
+import 'webview_gem.dart';
 import 'wobbly_polaroid.dart';
 
 /// Figma frame `3374-58588` reproduced. Per the request, text/fonts are not
@@ -61,14 +61,16 @@ class GlossyStonePage extends StatelessWidget {
                   height: _polH,
                   child: WobblyPolaroid(),
                 ),
-                // The special stone — rendered with REAL SVG <filter> effects
-                // (full_svg_flutter), overlaying the static one in the stamp.
+                // The special stone — a tiny TRANSPARENT WebView over just this
+                // region runs the full browser SVG <filter> stack (real
+                // feSpecularLighting gloss), overlaying the static one in the
+                // stamp seamlessly.
                 const Positioned(
                   left: _stoneLeft,
                   top: _stoneTop,
                   width: _stoneW,
                   height: _stoneH,
-                  child: SvgFilterGem(),
+                  child: WebViewGem(),
                 ),
               ],
             ),

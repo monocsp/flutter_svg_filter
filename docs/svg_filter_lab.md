@@ -301,3 +301,32 @@ gooey 융합·feGaussianBlur·무빙 sheen·sparkle 동작 확인). 단, 매우 
 기기·다중 인스턴스 성능은 별도 검증이 필요합니다. 리터럴 SVG 필터가 꼭 필요하면
 **① `full_svg_flutter`(네이티브) → ② WebView** 순으로 검토하고, 순수 실시간/인터랙션 효과는
 여전히 Fragment Shader/Canvas가 더 가볍고 제어가 쉽습니다.
+
+### 추가 발견 (2026-07) — SVG 필터 카테고리 3종 엔진 비교 (`/debug/filter-catalog`)
+
+"앱 효과를 개별 패키지 대신 SVG `<filter>` 몇 개로 처리 가능한가"를 검증하기 위해, 필터 기능을
+**카테고리**로 나누고 각 카테고리를 **① SVG filter(WebView) / ② re_svg(resvg) / ③ Flutter
+네이티브** 세 방식으로 나란히 렌더하는 스크롤 비교 화면을 추가했습니다
+(`--dart-define=FILTER_CATALOG=true`).
+
+| 카테고리 | SVG 프리미티브 | re_svg | Flutter 네이티브 |
+|---|---|---|---|
+| 가우시안 블러 | feGaussianBlur | ✅ | ✅ `ImageFilter.blur` |
+| 컬러 매트릭스 | feColorMatrix | ✅ | ✅ `ColorFilter.matrix` (동일 행렬) |
+| 모폴로지 | feMorphology | ✅ | ✅ `ImageFilter.dilate/erode` |
+| 구이(metaball) | feGaussianBlur+feColorMatrix | ✅ | ✅ blur+ColorFilter 조합 |
+| 드롭 섀도우 | feDropShadow | ✅ | ✅ 그림자 사본 스택 |
+| 글로우/블룸 | feGaussianBlur+feMerge | ✅ | ✅ 블러 사본 스택 |
+| 스페큘러 조명 | feSpecularLighting | ⚠️ 정적(애니 X) | ⚙️ `gloss.frag` 셰이더 |
+| 터뷸런스 | feTurbulence | ✅ | ⚙️ `grain.frag` 셰이더 |
+| 디스플레이스먼트 | feDisplacementMap | ❌ 결과 부정확 | ⚙️ `displacement.frag` 셰이더 |
+| 컨볼루션(엠보스) | feConvolveMatrix | ✅ | ⚙️ `convolve.frag` 셰이더 |
+
+**결론:**
+- **흔한 앱 효과 6종**(블러·컬러·모폴로지·구이·섀도우·글로우)은 **Flutter 내장
+  `ImageFilter`/`ColorFilter`만으로** SVG 필터와 픽셀 수준으로 동일하게 재현됩니다 — 별도 패키지 불필요.
+- **re_svg(resvg 0.42.0)** 는 대부분의 필터를 **브라우저와 동일하게 네이티브로** 렌더합니다(단, 정적).
+  예외: **`feDisplacementMap` 부정확**, **base64 `<image>`+필터 → 검은 화면**.
+- **feColorMatrix 색공간 주의**: SVG 기본은 linearRGB, Flutter는 sRGB. `color-interpolation-filters="sRGB"`
+  를 주면 세 엔진이 일치합니다.
+- **조명/노이즈/왜곡/컨볼루션**은 Flutter 내장이 없어 **Fragment Shader**로 처리해야 합니다(재현은 가능).

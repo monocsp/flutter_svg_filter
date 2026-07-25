@@ -21,6 +21,18 @@ class LabAssets {
   // feTurbulence/feDisplacementMap, animated sheen + sparkles), rendered
   // natively by full_svg_flutter. Includes its own face.
   static const String gem = '$_svgDir/gem.svg';
+  // Same gem authored for a browser engine (real feSpecularLighting gloss etc.),
+  // shown via a tiny transparent WebView overlay.
+  static const String gemHtml = '$_svgDir/gem.html';
+  // Comparison variants: plain (no filter) + a static real-specular filter for
+  // re_svg (resvg renders SVG filters natively but not SMIL/CSS animation).
+  static const String gemPlain = '$_svgDir/gem_plain.svg';
+  static const String gemResvg = '$_svgDir/gem_resvg.svg';
+  // Chrome-rendered reference of gem_resvg.svg. NOTE: re_svg turned out to link
+  // and render fine on the iOS **simulator** too (once the resvg Pod is cleanly
+  // installed), so the comparison screen renders re_svg live and this PNG is
+  // kept only as an offline reference.
+  static const String resvgRef = '$_svgDir/resvg_ref.png';
   static const String glossShader = '$_shaderDir/gloss.frag';
 
   static const String svgGaussianBlur = '$_svgDir/svg_gaussian_blur.svg';
@@ -31,6 +43,7 @@ class LabAssets {
 
   static const String grainShader = '$_shaderDir/grain.frag';
   static const String displacementShader = '$_shaderDir/displacement.frag';
+  static const String convolveShader = '$_shaderDir/convolve.frag';
 }
 
 /// A single SVG capability rendered in the "SVG basic rendering" section.

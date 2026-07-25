@@ -2,20 +2,40 @@ PODS:
   - Flutter (1.0.0)
   - quickjs_engine (0.1.0):
     - Flutter
+  - re_svg (0.0.1):
+    - Flutter
+    - resvg (~> 0.1.2)
+  - resvg (0.1.2)
+  - webview_flutter_wkwebview (0.0.1):
+    - Flutter
+    - FlutterMacOS
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
   - quickjs_engine (from `.symlinks/plugins/quickjs_engine/ios`)
+  - re_svg (from `.symlinks/plugins/re_svg/ios`)
+  - webview_flutter_wkwebview (from `.symlinks/plugins/webview_flutter_wkwebview/darwin`)
+
+SPEC REPOS:
+  trunk:
+    - resvg
 
 EXTERNAL SOURCES:
   Flutter:
     :path: Flutter
   quickjs_engine:
     :path: ".symlinks/plugins/quickjs_engine/ios"
+  re_svg:
+    :path: ".symlinks/plugins/re_svg/ios"
+  webview_flutter_wkwebview:
+    :path: ".symlinks/plugins/webview_flutter_wkwebview/darwin"
 
 SPEC CHECKSUMS:
   Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
   quickjs_engine: 5549178d16b51c5ec5188363f9c3adaaccea8f50
+  re_svg: 0522166aeb720488c4379349894af5d2f4994a3a
+  resvg: 0c79160ff7225147153f9c8e2bda5377714a4a54
+  webview_flutter_wkwebview: 8ebf4fded22593026f7dbff1fbff31ea98573c8d
 
 PODFILE CHECKSUM: 3c63482e143d1b91d2d2560aee9fb04ecc74ac7e
 

@@ -1,129 +1,92 @@
-<svg viewBox="0 0 114 106" preserveAspectRatio="xMidYMid meet"
-     xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rainbow gemstone heart">
-  <style>
-    .spark { transform-box: fill-box; transform-origin: center;
-             animation: twinkle 1.8s ease-in-out infinite; }
-    .spark.s2 { animation-delay: -.6s; }
-    .spark.s3 { animation-delay: -1.15s; }
-    @keyframes twinkle {
-      0%, 100% { opacity: .12; transform: scale(.25) rotate(0deg); }
-      45%      { opacity: 1;   transform: scale(1.15) rotate(28deg); }
-      65%      { opacity: .35; transform: scale(.55) rotate(44deg); }
-    }
-  </style>
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="82" viewBox="0 0 90 82" fill="none">
+<style>
+  .spark { transform-box: fill-box; transform-origin: center;
+           animation: twinkle 1.9s ease-in-out infinite; }
+  .spark.s2 { animation-delay: -.75s; } .spark.s3 { animation-delay: -1.35s; }
+  @keyframes twinkle {
+    0%,100% { opacity:.08; transform: scale(.25) rotate(0deg); }
+    45%     { opacity:1;   transform: scale(1.15) rotate(25deg); }
+    68%     { opacity:.3;  transform: scale(.5) rotate(40deg); }
+  }
+</style>
+<defs>
+  <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="white" stop-opacity="0"/>
+    <stop offset=".40" stop-color="white" stop-opacity=".05"/>
+    <stop offset=".52" stop-color="white" stop-opacity=".55"/>
+    <stop offset=".62" stop-color="#e8fbff" stop-opacity=".18"/>
+    <stop offset="1" stop-color="white" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="softHalo" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="2.6"/></filter>
+  <filter id="sheenSoft" x="-60%" y="-30%" width="220%" height="160%">
+    <feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="sparkGlow" x="-200%" y="-200%" width="500%" height="500%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="1.0" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<path d="M34.0812 10.731L42.3398 19.5646L48.4954 6.26964L67.1678 4.5789L79.0672 17.944L80.3403 34.3425L67.7984 57.7549L49.0626 74.542L24.7119 63.023L7.10699 42.9181L9.28033 19.2469L22.1274 10.3058L34.0812 10.731Z" fill="#cf9bf0" opacity=".42" filter="url(#softHalo)"/>
 
-  <defs>
-    <path id="heartPath" d="M57 94 C51 87 15 64 15 35 C15 15 39 8 57 28
-      C75 8 99 15 99 35 C99 64 63 87 57 94 Z"/>
-    <clipPath id="heartClip"><use href="#heartPath"/></clipPath>
+<g id="dol-rare">
+<g id="Mask group">
+<mask id="mask0_0_433" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="7" y="4" width="74" height="71">
+<path id="Vector 9475" d="M34.0812 10.731L42.3398 19.5646L48.4954 6.26964L67.1678 4.5789L79.0672 17.944L80.3403 34.3425L67.7984 57.7549L49.0626 74.542L24.7119 63.023L7.10699 42.9181L9.28033 19.2469L22.1274 10.3058L34.0812 10.731Z" fill="white" />
+</mask>
+<g mask="url(#mask0_0_433)">
+<path id="Polygon 67" d="M41.3022 34.8911L56.7156 82.9803L41.2866 84.5701L41.3022 34.8911Z" fill="#FCC8E8" />
+<path id="Polygon 88" d="M49.4857 60.9768L56.7141 82.9796L39.3878 83.8156L49.4857 60.9768Z" fill="#E1C0FF" />
+<path id="Polygon 69" d="M41.2992 34.8909L69.5155 74.6355L56.1528 81.6509L41.2992 34.8909Z" fill="#E2C9FD" />
+<path id="Polygon 71" d="M41.3032 34.8906L71.0926 58.5986L63.8583 67.299L41.3032 34.8906Z" fill="#BFD9F9" />
+<path id="Polygon 72" d="M41.3032 34.8906L73.8199 48.2628L70.6041 58.7131L41.3032 34.8906Z" fill="#B2F4F6" />
+<path id="Polygon 73" d="M41.3032 34.8906L77.2663 40.9902L74.4282 48.6586L41.3032 34.8906Z" fill="#A6F1D2" />
+<path id="Polygon 74" d="M41.3032 34.8906L80.7218 31.5609L77.8746 41.386L41.3032 34.8906Z" fill="#D3F4BA" />
+<path id="Polygon 75" d="M41.3032 34.8906L81.0068 21.7987L81.8185 31.842L41.3032 34.8906Z" fill="#F8F3AF" />
+<path id="Polygon 76" d="M41.3018 34.8881L77.8699 12.8378L81.0042 21.7974L41.3018 34.8881Z" fill="#F6D2A0" />
+<path id="Polygon 77" d="M41.3025 34.8894L74.8725 0.0776421L79.8233 12.3808L41.3025 34.8894Z" fill="#FDC8AB" />
+<path id="Polygon 78" d="M41.2973 34.8907L63.1668 -1.48316L73.7661 1.95296L41.2973 34.8907Z" fill="#FDBABA" />
+<path id="Polygon 79" d="M41.2999 34.8902L50.1091 -0.0339621L62.1827 0.902439L41.2999 34.8902Z" fill="#FDC8AB" />
+<path id="Polygon 70" d="M41.3002 34.8914L11.0027 -0.745436L23.6922 -8.97678L41.3002 34.8914Z" fill="#E2C9FD" />
+<path id="Polygon 80" d="M41.3032 34.8906L-0.679627 9.73576L13.5038 2.0965L41.3032 34.8906Z" fill="#BFD9F9" />
+<path id="Polygon 81" d="M41.3032 34.8906L3.03561 25.5606L5.77197 13.0684L41.3032 34.8906Z" fill="#B2F4F6" />
+<path id="Polygon 82" d="M41.3032 34.8906L3.47879 36.2291L6.20609 25.8935L41.3032 34.8906Z" fill="#A6F1D2" />
+<path id="Polygon 83" d="M41.3032 34.8906L6.11551 47.4598L7.01788 35.9368L41.3032 34.8906Z" fill="#D3F4BA" />
+<path id="Polygon 84" d="M41.2969 34.8926L16.0732 56.9723L6.47957 46.8364L41.2969 34.8926Z" fill="#F8F3AF" />
+<path id="Polygon 85" d="M41.2991 34.8915L21.5318 64.8474L15.5867 57.0866L41.2991 34.8915Z" fill="#F6D2A0" />
+<path id="Polygon 86" d="M41.3034 34.8904L30.1803 68.7424L22.6409 62.972L41.3034 34.8904Z" fill="#FDC8AB" />
+<path id="Polygon 87" d="M41.2996 34.891L41.6156 75.7533L29.318 69.4838L41.2996 34.891Z" fill="#FDBABA" />
+<path id="Polygon 68" d="M41.2973 34.8917L53.4503 -12.1289L22.8241 -10.8634L41.2973 34.8917Z" fill="#FCC8E8" />
 
-    <linearGradient id="baseRainbow" x1="12" y1="10" x2="101" y2="95" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#58eaff"/><stop offset=".22" stop-color="#6174ff"/>
-      <stop offset=".48" stop-color="#f24eff"/><stop offset=".72" stop-color="#ff5478"/>
-      <stop offset="1" stop-color="#ffd75e"/>
-    </linearGradient>
-    <linearGradient id="sheenGradient" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="white" stop-opacity="0"/>
-      <stop offset=".48" stop-color="white" stop-opacity=".04"/>
-      <stop offset=".55" stop-color="white" stop-opacity=".9"/>
-      <stop offset=".62" stop-color="#bffcff" stop-opacity=".18"/>
-      <stop offset="1" stop-color="white" stop-opacity="0"/>
-    </linearGradient>
+  <rect x="-42" y="-26" width="16" height="132" fill="url(#sheenGrad)"
+        filter="url(#sheenSoft)" transform="rotate(24 45 41)">
+    <animate attributeName="x" values="-42;102" dur="3.2s" begin=".3s" repeatCount="indefinite"/>
+  </rect>
+</g>
+</g>
+<g id="highlight" style="mix-blend-mode:screen">
+<path d="M37.2196 18.6958L43.0603 21.4751L52.2021 16.2159L62.092 18.5634L68.014 32.7377L58.7226 48.4086L48.2168 63.3269L34.2221 56.7549L26.2135 51.3716L19.4791 42.5762L21.3648 30.7193L28.6294 19.6749L37.2196 18.6958Z" fill="url(#paint0_linear_0_433)" fill-opacity="0.6" />
+</g>
+</g>
+<defs>
+<filter id="filter0_i_0_433" x="34.7499" y="33.5737" width="18.685" height="11.9226" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+<feOffset dy="-0.941176" />
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1" />
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.32 0" />
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_433" />
+</filter>
+<linearGradient id="paint0_linear_0_433" x1="38.9556" y1="17.2506" x2="49.692" y2="62.9805" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.3" />
+<stop offset="1" stop-color="white" />
+</linearGradient>
+</defs>
 
-    <filter id="gemMaterial" filterUnits="userSpaceOnUse" x="4" y="4" width="106" height="98"
-      color-interpolation-filters="sRGB">
-      <feTurbulence id="gemNoise" type="fractalNoise" baseFrequency=".025 .04" numOctaves="2"
-        seed="8" stitchTiles="stitch" result="noise">
-        <animate attributeName="baseFrequency"
-          values=".025 .040; .034 .052; .022 .044; .025 .040" dur="5.5s" repeatCount="indefinite"/>
-      </feTurbulence>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="0.6"
-        xChannelSelector="R" yChannelSelector="G" result="warped"/>
-      <!-- Pastel-ise the facet artwork (desaturate + mix white, hue preserved)
-           BEFORE lighting, so the specular sheen stays bright. -->
-      <feColorMatrix in="warped" type="saturate" values="0.68" result="warpedDesat"/>
-      <feComponentTransfer in="warpedDesat" result="warpedPastel">
-        <feFuncR type="linear" slope="0.78" intercept="0.16"/>
-        <feFuncG type="linear" slope="0.78" intercept="0.16"/>
-        <feFuncB type="linear" slope="0.78" intercept="0.16"/>
-      </feComponentTransfer>
-      <feGaussianBlur in="SourceAlpha" stdDeviation="0.45" result="heightMap"/>
-      <feSpecularLighting in="heightMap" surfaceScale="5" specularConstant=".92"
-        specularExponent="26" lighting-color="#ffffff" result="specular">
-        <feDistantLight id="gemLight" azimuth="-35" elevation="56">
-          <animate attributeName="azimuth" values="-35; 35; 145; 255; 325" dur="6s" repeatCount="indefinite"/>
-        </feDistantLight>
-      </feSpecularLighting>
-      <feComposite in="specular" in2="SourceAlpha" operator="in" result="specularClipped"/>
-      <feColorMatrix in="specularClipped" type="matrix"
-        values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .78 0" result="specularSoft"/>
-      <feColorMatrix in="noise" type="luminanceToAlpha" result="noiseAlpha"/>
-      <feComponentTransfer in="noiseAlpha" result="shimmerAlpha">
-        <feFuncA type="table" tableValues="0 0 0 .02 .08 .22 .52"/>
-      </feComponentTransfer>
-      <feFlood flood-color="#ffeaff" flood-opacity=".62" result="shimmerColor"/>
-      <feComposite in="shimmerColor" in2="shimmerAlpha" operator="in" result="coloredShimmer"/>
-      <feComposite in="coloredShimmer" in2="SourceAlpha" operator="in" result="shimmerClipped"/>
-      <feBlend in="warpedPastel" in2="shimmerClipped" mode="screen" result="shimmered"/>
-      <feBlend in="shimmered" in2="specularSoft" mode="screen" result="lit"/>
-      <feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="haloAlpha"/>
-      <feFlood flood-color="#d77cff" flood-opacity=".42" result="haloColor"/>
-      <feComposite in="haloColor" in2="haloAlpha" operator="in" result="halo"/>
-      <feMerge><feMergeNode in="halo"/><feMergeNode in="lit"/></feMerge>
-    </filter>
-
-    <filter id="softSheen" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="1.5"/>
-    </filter>
-    <filter id="sparkGlow" x="-150%" y="-150%" width="400%" height="400%">
-      <feGaussianBlur in="SourceGraphic" stdDeviation="1.5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-
-  <g id="motion">
-    <g filter="url(#gemMaterial)">
-      <use href="#heartPath" fill="url(#baseRainbow)"/>
-      <g clip-path="url(#heartClip)">
-        <path d="M14 29 L39 12 L44 43 L15 49 Z" fill="#54e8ff" fill-opacity=".82"/>
-        <path d="M39 12 L57 28 L44 43 Z" fill="#6672ff" fill-opacity=".86"/>
-        <path d="M57 28 L76 12 L70 44 L44 43 Z" fill="#d95cff" fill-opacity=".78"/>
-        <path d="M76 12 L100 30 L70 44 Z" fill="#ff67bb" fill-opacity=".8"/>
-        <path d="M15 49 L44 43 L36 69 L20 63 Z" fill="#376eff" fill-opacity=".72"/>
-        <path d="M44 43 L57 28 L70 44 L57 61 Z" fill="#ff72e8" fill-opacity=".74"/>
-        <path d="M70 44 L100 30 L94 62 L78 69 Z" fill="#ff5c78" fill-opacity=".72"/>
-        <path d="M36 69 L57 61 L57 94 L24 66 Z" fill="#824cff" fill-opacity=".8"/>
-        <path d="M57 61 L78 69 L90 66 L57 94 Z" fill="#ff9b52" fill-opacity=".74"/>
-        <path d="M44 43 L57 61 L36 69 Z" fill="#75efff" fill-opacity=".34"/>
-        <path d="M57 61 L70 44 L78 69 Z" fill="#fff0ad" fill-opacity=".28"/>
-        <g fill="none" stroke="white" stroke-opacity=".17" stroke-width=".55">
-          <path d="M39 12 L44 43 L15 49"/>
-          <path d="M57 28 L44 43 L36 69 L57 61 L70 44 L76 12"/>
-          <path d="M70 44 L100 30"/>
-          <path d="M36 69 L57 94 L78 69"/>
-        </g>
-      </g>
-    </g>
-
-    <g clip-path="url(#heartClip)" opacity=".7">
-      <rect x="-48" y="-15" width="24" height="135" fill="url(#sheenGradient)"
-        filter="url(#softSheen)" transform="rotate(24 57 53)">
-        <animate attributeName="x" values="-48; 132" dur="3.2s" begin=".4s" repeatCount="indefinite"/>
-      </rect>
-    </g>
-
-    <!-- Cute face — drawn on top of the gem, unfiltered so it stays crisp. -->
-    <g>
-      <ellipse cx="47" cy="50" rx="3.4" ry="2.2" fill="#dd5cc0"/>
-      <ellipse cx="67" cy="50" rx="3.4" ry="2.2" fill="#dd5cc0"/>
-      <path d="M51 58 Q57 64 63 58" fill="none" stroke="#dd5cc0"
-        stroke-width="2.4" stroke-linecap="round"/>
-    </g>
-
-    <g filter="url(#sparkGlow)" fill="white">
-      <path class="spark s1" d="M88 18 L90 24 L96 26 L90 28 L88 34 L86 28 L80 26 L86 24 Z"/>
-      <path class="spark s2" d="M24 52 L25.5 56 L30 57.5 L25.5 59 L24 63 L22.5 59 L18 57.5 L22.5 56 Z"/>
-      <path class="spark s3" d="M76 75 L77.2 78.4 L81 79.5 L77.2 80.7 L76 84 L74.8 80.7 L71 79.5 L74.8 78.4 Z"/>
-    </g>
-  </g>
+<g id="face"><path d="M48.2932 40.3768C48.8117 40.2949 49.3113 40.6523 49.3378 41.1767C49.4158 42.7285 48.9688 44.8028 45.2478 45.3923C41.2838 46.02 40.0304 43.6574 40.0309 42.2373C40.0314 41.8852 40.3312 41.6378 40.679 41.5827L48.2932 40.3768ZM47.8894 33.6682C49.7186 33.4696 51.3524 33.5134 52.8058 34.483C53.4545 34.9158 53.6298 35.793 53.1971 36.4418C52.7643 37.0905 51.8871 37.2658 51.2383 36.8331C50.6462 36.4381 49.8688 36.2947 48.1957 36.4763C47.4204 36.5604 46.7229 36.0006 46.6385 35.2254C46.5543 34.4502 47.1143 33.7527 47.8894 33.6682ZM39.6311 34.8417C40.3975 34.6974 41.1358 35.202 41.2804 35.9682C41.4247 36.7347 40.9205 37.474 40.154 37.6184C39.23 37.7924 38.6601 37.9678 38.2472 38.1697C37.8619 38.358 37.5589 38.5951 37.2152 38.979C36.6949 39.56 35.8019 39.6094 35.2207 39.0892C34.64 38.5689 34.5905 37.6758 35.1106 37.0947C35.6512 36.4909 36.2376 36.0084 37.0075 35.6321C37.7497 35.2694 38.6023 35.0353 39.6311 34.8417Z" fill="#e66ade"/></g>
+<g filter="url(#sparkGlow)" fill="#ffffff">
+  <path class="spark s1" d="M24,20.6 L25.232,23.768 L28.4,25 L25.232,26.232 L24,29.4 L22.768,26.232 L19.6,25 L22.768,23.768 Z"/>
+  <path class="spark s2" d="M66,25.4 L67.008,27.992 L69.6,29 L67.008,30.008 L66,32.6 L64.992,30.008 L62.4,29 L64.992,27.992 Z"/>
+  <path class="spark s3" d="M52,57.0 L52.84,59.16 L55.0,60 L52.84,60.84 L52,63.0 L51.16,60.84 L49.0,60 L51.16,59.16 Z"/>
+</g>
 </svg>

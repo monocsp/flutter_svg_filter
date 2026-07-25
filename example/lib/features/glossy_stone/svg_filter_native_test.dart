@@ -60,13 +60,28 @@ class SvgFilterNativeTest extends StatelessWidget {
   <circle cx="60" cy="60" r="40" fill="#9B5CFF" filter="url(#gloss)"/>
 </svg>''';
 
+  /// Same shape/colours but the gloss uses only blur + composite + blend
+  /// (no feSpecularLighting) — isolates whether specular lighting is the bug.
+  static const String _noSpec = '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs><filter id="ns" filterUnits="userSpaceOnUse" x="-10" y="-10" width="140" height="140">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
+    <feFlood flood-color="#ffffff" flood-opacity=".85" result="w"/>
+    <feComposite in="w" in2="b" operator="in" result="glow"/>
+    <feComposite in="glow" in2="SourceAlpha" operator="in" result="glowCut"/>
+    <feBlend in="SourceGraphic" in2="glowCut" mode="screen"/>
+  </filter></defs>
+  <circle cx="60" cy="60" r="40" fill="#9B5CFF" filter="url(#ns)"/>
+</svg>''';
+
   @override
   Widget build(BuildContext context) {
     final List<(String, String)> cases = <(String, String)>[
+      ('① feSpecularLighting → 보라 원에 광택 (흰색으로 날아가면 버그)', _gloss),
+      ('② feSpecularLighting 없이 blur+composite만 → 정상 색이어야', _noSpec),
       ('feGaussianBlur → 흐려져야 함', _blur),
       ('gooey (blur+colorMatrix) → 두 원이 융합', _gooey),
       ('feTurbulence+feDisplacementMap (애니메이션) → 줄무늬가 물결', _disp),
-      ('feSpecularLighting (애니메이션) → 움직이는 광택', _gloss),
     ];
     return Scaffold(
       appBar: AppBar(title: const Text('Native SVG <filter> Test')),
